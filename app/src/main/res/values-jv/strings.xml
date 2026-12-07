@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Mbatalake sawetara watesan transfer Bluetooth.</string>
+    <string name="status_active">Modul aktif</string>
+    <string name="status_active_desc">Sambung menyang framework LSPosed. Pangowahan langsung berlaku, ora perlu restart.</string>
+    <string name="status_inactive">Modul ora aktif</string>
+    <string name="status_inactive_desc">Aktifna modul lan scope-e ing LSPosed, banjur bukak maneh layar iki.</string>
+    <string name="feature_receive_title">Bukak wates jinis panrima Bluetooth</string>
+    <string name="feature_receive_desc">Nampa transfer Bluetooth mlebu saka jinis MIME apa wae, ora mung daftar stok.</string>
+    <string name="feature_send_title">Bukak wates pangiriman Bluetooth lan tampilake Bluetooth ing share sheet</string>
+    <string name="feature_send_desc">Kirim file apa wae liwat Bluetooth, sanadyan saka layar sing nyaring miturut jinis file, lan tambahake baris Bluetooth ing share sheet kanggo kabeh jinis file. Perlu restart sistem supaya berlaku.</string>
+    <string name="feature_discoverable_title">Tansah bisa dideteksi</string>
+    <string name="feature_discoverable_desc">Tansahake Bluetooth bisa dideteksi tanpa mbukak kaca pasangan, tanpa wates wektu.</string>
+    <string name="toast_scope_missing">Tandhani %1$s ing scope LSPosed dhisik</string>
+    <string name="toast_not_activated">Modul ora diaktifna ing LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Setelan</string>
+    <string name="nav_about">Bab</string>
+    <string name="about_version_title">Versi saiki</string>
+    <string name="about_project_title">Kaca proyek</string>
+    <string name="about_open_failed">Ora ana app sing bisa mbukak link iki</string>
+    <string name="update_latest_title">Versi paling anyar</string>
+    <string name="update_tap_check">Ketuk kanggo mriksa ing GitHub</string>
+    <string name="update_checking">Nggolèki…</string>
+    <string name="update_available">%1$s, ketuk kanggo ngundhuh</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Ketuk kanggo nginstal</string>
+    <string name="update_need_permission">Butuh idin nginstal, ketuk kanggo ngidinna</string>
+    <string name="update_failed">Pamriksan gagal, ketuk kanggo nyoba maneh</string>
+    <string name="update_install_failed">Ora ana installer kanggo file iki</string>
+</resources>

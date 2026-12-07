@@ -11,6 +11,7 @@ import android.util.Log;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
+import app.bluetoothtransferunlock.core.HookPrefs;
 import app.bluetoothtransferunlock.core.Hooks;
 
 import java.lang.reflect.Executable;
@@ -23,6 +24,12 @@ import java.util.List;
 
 /**
  * Feature 3: be discoverable without opening the pairing page.
+ *
+ * <p>Switched through {@link HookPrefs#discoverableUnlock()}. The clamp hooks
+ * ({@code set*DiscoverableTimeout*}, {@code setScanMode*}) check the switch on
+ * every call and proceed untouched when it is off, so turning the switch off
+ * stops both the timeout clamping and the re-assertion watchdog on the next
+ * tick. The watchdog itself exits immediately when the switch is off.</p>
  *
  * <p>The discoverable window is a <em>timeout</em>, not a mode: every Android release
  * between 9 and 16 ends up writing {@code BT_PROPERTY_ADAPTER_DISCOVERABLE_TIMEOUT} to the
@@ -257,9 +264,13 @@ public final class ScanModeHooks {
     }
 
     /** The Bluetooth APK owns the pin, so the watchdog runs only there. */
-    public static int installBluetoothApp(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    public static int installBluetoothApp(@NonNull Hooks h, @NonNull HookPrefs prefs,
+                                          @NonNull ClassLoader loader) {
+        PREFERENCES = prefs;
         int installed = install(h, loader, true);
         if (installed > 0) {
+            // Always armed: the watchdog is cheap while the switch is off because verify()
+            // exits immediately, and this way turning the switch on needs no restart either.
             startWatchdog(h);
         }
         return installed;
@@ -270,9 +281,16 @@ public final class ScanModeHooks {
      * here: the timeout is clamped on the way through and the Bluetooth APK stays the
      * single place that decides what "discoverable" means.
      */
-    public static int installSystemServer(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    public static int installSystemServer(@NonNull Hooks h, @NonNull HookPrefs prefs,
+                                           @NonNull ClassLoader loader) {
+        PREFERENCES = prefs;
         return install(h, loader, false);
     }
+
+    /** Non-null after install; static because the hooks are installed through static methods. */
+    @NonNull
+    private static volatile HookPrefs PREFERENCES =
+            new HookPrefs(new app.bluetoothtransferunlock.core.OffPreferences());
 
     private static int install(@NonNull Hooks h, @NonNull ClassLoader loader, boolean owner) {
         int installed = 0;
@@ -315,6 +333,9 @@ public final class ScanModeHooks {
         }
         return h.hookMethods(clazz, "scan.timeout", method ->
                 Hooks.lower(method.getName()).contains("setdiscoverabletimeout"), chain -> {
+            if (!PREFERENCES.discoverableUnlock()) {
+                return chain.proceed();
+            }
             Object[] args = chain.getArgs().toArray();
             boolean changed = false;
             for (int i = 0; i < args.length; i++) {
@@ -353,6 +374,9 @@ public final class ScanModeHooks {
         }
         return h.hookMethods(clazz, "scan.mode", method ->
                 Hooks.lower(method.getName()).contains("setscanmode"), chain -> {
+            if (!PREFERENCES.discoverableUnlock()) {
+                return chain.proceed();
+            }
             Object self = chain.getThisObject();
             Object[] args = chain.getArgs().toArray();
             List<Integer> numeric = Hooks.numericArgIndexes(Arrays.asList(args));
@@ -383,8 +407,10 @@ public final class ScanModeHooks {
         return h.hookMethods(clazz, "scan.propertyChanged", method ->
                 Hooks.lower(method.getName()).contains("propertychangedcallback"), chain -> {
             Object result = chain.proceed();
-            remember(chain.getThisObject());
-            verify(h, "property changed");
+            if (PREFERENCES.discoverableUnlock()) {
+                remember(chain.getThisObject());
+                verify(h, "property changed");
+            }
             return result;
         });
     }
@@ -400,6 +426,9 @@ public final class ScanModeHooks {
         }
         return h.hookMethods(clazz, "scan.capture", ScanModeHooks::isEnableCallback, chain -> {
             Object result = chain.proceed();
+            if (!PREFERENCES.discoverableUnlock()) {
+                return result;
+            }
             Object self = chain.getThisObject();
             if (self == null) {
                 return result;
@@ -588,7 +617,7 @@ public final class ScanModeHooks {
 
     /** Re-assert discoverable with a zero timeout if the live scan mode lost it. */
     private static void verify(@NonNull Hooks h, String reason) {
-        if (!PIN.wanted) {
+        if (!PREFERENCES.discoverableUnlock() || !PIN.wanted) {
             return;
         }
         int live = read(true);

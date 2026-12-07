@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Odstraňuje niektoré obmedzenia prenosu cez Bluetooth.</string>
+    <string name="status_active">Modul aktívny</string>
+    <string name="status_active_desc">Pripojené k frameworku LSPosed. Zmeny sa prejavia okamžite, reštart nie je potrebný.</string>
+    <string name="status_inactive">Modul nie je aktívny</string>
+    <string name="status_inactive_desc">Povoľte modul a jeho rozsah v LSPosed a potom túto obrazovku znovu otvorte.</string>
+    <string name="feature_receive_title">Odomknúť obmedzenia typu prijímania Bluetooth</string>
+    <string name="feature_receive_desc">Priímajte prichádzajúce prenosy Bluetooth akéhokoľvek typu MIME, nielen predvolený zoznam.</string>
+    <string name="feature_send_title">Odomknúť obmedzenia odosielania Bluetooth a zobraziť Bluetooth v paneli zdieľania</string>
+    <string name="feature_send_desc">Posielajte akýkoľvek súbor cez Bluetooth, aj z obrazoviek filtrujúcich podľa typu súboru, a pridajte riadok Bluetooth do panelu zdieľania pre všetky typy súborov. Vyžaduje reštart systému.</string>
+    <string name="feature_discoverable_title">Vždy vyhľadateľný</string>
+    <string name="feature_discoverable_desc">Udržujte Bluetooth vyhľadateľné bez otvorenia stránky párovania, bez časového limitu.</string>
+    <string name="toast_scope_missing">Najprv začiarknite %1$s v rozsahu LSPosed</string>
+    <string name="toast_not_activated">Modul nie je v LSPosed povolený</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Nastavenia</string>
+    <string name="nav_about">O aplikácii</string>
+    <string name="about_version_title">Aktuálna verzia</string>
+    <string name="about_project_title">Stránka projektu</string>
+    <string name="about_open_failed">Tento odkaz nedokáže otvoriť žiadna aplikácia</string>
+    <string name="update_latest_title">Najnovšia verzia</string>
+    <string name="update_tap_check">Klepnutím skontrolujete na GitHube</string>
+    <string name="update_checking">Kontrolujem…</string>
+    <string name="update_available">%1$s, klepnutím stiahnete</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Klepnutím nainštalujete</string>
+    <string name="update_need_permission">Vyžaduje sa povolenie na inštaláciu, klepnutím povolíte</string>
+    <string name="update_failed">Kontrola zlyhala, klepnutím skúsite znova</string>
+    <string name="update_install_failed">Pre tento súbor nie je k dispozícii žiadny inštalátor</string>
+</resources>

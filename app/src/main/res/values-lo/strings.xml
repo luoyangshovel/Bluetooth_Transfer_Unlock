@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ຍົກເລີກຂໍ້ຈຳກັດບາງສ່ວນຂອງການສົ່ງຜ່ານ Bluetooth.</string>
+    <string name="status_active">ໂມດູນເປີດໃຊ້ງານ</string>
+    <string name="status_active_desc">ເຊື່ອມຕໍ່ກັບ LSPosed framework ແລ້ວ. ການປ່ຽນແປງມີຜົນທັນທີ ບໍ່ຈຳເປັນຕ້ອງຣີສຕາຣ໌.</string>
+    <string name="status_inactive">ໂມດູນບໍ່ເປີດໃຊ້ງານ</string>
+    <string name="status_inactive_desc">ເປີດໃຊ້ໂມດູນ ແລະ ຂອບເຂດຂອງມັນໃນ LSPosed ແລ້ວ ເປີດໜ້າຈໍນີ້ຄືນໃໝ່.</string>
+    <string name="feature_receive_title">ປົດລັອກຂໍ້ຈຳກັດປະເພດການຮັບບລູທູດ</string>
+    <string name="feature_receive_desc">ຮັບການໂອນຍ້າຍບລູທູດທີ່ເຂົ້າມາທຸກປະເພດ MIME ບໍ່ພຽງແຕ່ລາຍການຕົ້ນສະບັບ.</string>
+    <string name="feature_send_title">ປົດລັອກຂໍ້ຈຳກັດການສົ່ງບລູທູດ ແລະ ສະແດງບລູທູດໃນແຜ່ນແບ່ງປັນ</string>
+    <string name="feature_send_desc">ສົ່ງໄຟລ໌ໃດກໍໄດ້ຜ່ານບລູທູດ ເຖິງແມ່ນຈາກໜ້າຈໍທີ່ຕອງຕາມປະເພດໄຟລ໌ ແລະ ເພີ່ມແຖວບລູທູດໃນແຜ່ນແບ່ງປັນສຳລັບໄຟລ໌ທຸກປະເພດ. ຕ້ອງຣີສຕາຣ໌ລະບົບເພື່ອໃຫ້ມີຜົນ.</string>
+    <string name="feature_discoverable_title">ຄົ້ນພົບໄດ້ຕະຫຼອດ</string>
+    <string name="feature_discoverable_desc">ຮັກສາບລູທູດໃຫ້ຄົ້ນພົບໄດ້ໂດຍບໍ່ເປີດໜ້າຈັບຄູ່ ໂດຍບໍ່ມີເວລາຈຳກັດ.</string>
+    <string name="toast_scope_missing">ໝາຍເອົາ %1$s ໃນຂອບເຂດ LSPosed ກ່ອນ</string>
+    <string name="toast_not_activated">ໂມດູນບໍ່ໄດ້ເປີດໃຊ້ໃນ LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ການຕັ້ງຄ່າ</string>
+    <string name="nav_about">ກ່ຽວກັບ</string>
+    <string name="about_version_title">ເວີຊັນປັດຈຸບັນ</string>
+    <string name="about_project_title">ໜ້າໂຄງການ</string>
+    <string name="about_open_failed">ບໍ່ມີແອັບໃດສາມາດເປີດລິ້ງນີ້ໄດ້</string>
+    <string name="update_latest_title">ເວີຊັນຫຼ້າສຸດ</string>
+    <string name="update_tap_check">ແຕະເພື່ອກວດສອບໃນ GitHub</string>
+    <string name="update_checking">ກຳລັງກວດສອບ…</string>
+    <string name="update_available">%1$s ແຕະເພື່ອດາວໂຫລດ</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ແຕະເພື່ອຕິດຕັ້ງ</string>
+    <string name="update_need_permission">ຕ້ອງມີສິດຕິດຕັ້ງ ແຕະເພື່ອອະນຸຍາດ</string>
+    <string name="update_failed">ການກວດສອບບໍ່ສຳເລັດ ແຕະເພື່ອລອງໃໝ່</string>
+    <string name="update_install_failed">ບໍ່ມີຕົວຕິດຕັ້ງສຳລັບໄຟລ໌ນີ້</string>
+</resources>

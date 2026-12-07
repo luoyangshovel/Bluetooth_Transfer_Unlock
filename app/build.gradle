@@ -1,5 +1,10 @@
 plugins {
+    // AGP 9 compiles Kotlin itself (built-in KGP 2.2.10); applying
+    // org.jetbrains.kotlin.android on top clashes with the built-in 'kotlin'
+    // extension. Only the Compose compiler plugin is added on top, pinned to
+    // the same KGP version AGP 9.0-9.5 uses at runtime.
     id 'com.android.application' version '9.1.0'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.2.10'
 }
 
 // Release signing comes from keystore.properties, which is gitignored; without it the
@@ -12,7 +17,9 @@ if (keystorePropsFile.exists()) {
 
 android {
     namespace 'app.bluetoothtransferunlock'
-    compileSdk 36
+    // 37: required by io.github.libxposed:service 102.0.0's AAR metadata.
+    // AGP 9.1 only recommends up to 36, hence the suppression below.
+    compileSdk 37
     buildToolsVersion '36.0.0'
 
     defaultConfig {
@@ -22,12 +29,33 @@ android {
         applicationId 'io.github.luoyangshovel.bluetoothtransferunlock'
         minSdk 26
         targetSdk 36
-        versionCode 2
-        versionName '1.1'
+        versionCode 3
+        versionName '1.2'
+
+        // Only 64-bit: every Android device that can run LSPosed (API 26+ on the
+        // arm64 side, or the emulator) is arm64-v8a in practice. Dropping the other
+        // ABIs removes three copies of the only native lib we ship.
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    // Trim the resources that ride along with the Compose/Kotlin runtime but are
+    // never read at runtime: the compiler's built-in metadata, debug probe marker
+    // and library version stamps.
+    packagingOptions {
+        resources {
+            excludes += [
+                'kotlin/**',
+                'META-INF/*.version',
+                'DebugProbesKt.bin',
+            ]
+        }
     }
 
     buildFeatures {
         buildConfig false
+        compose true
     }
 
     signingConfigs {
@@ -46,7 +74,11 @@ android {
             minifyEnabled false
         }
         release {
-            minifyEnabled false
+            // R8 strips the Compose framework down to what this screen actually
+            // uses: ~9 MB of dex becomes ~1 MB. The keep rules in
+            // proguard-rules.pro protect the hook entry and the framework binder.
+            minifyEnabled true
+            shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             signingConfig keystoreProps.isEmpty() ? signingConfigs.debug : signingConfigs.release
         }
@@ -56,6 +88,9 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+
+    // AGP 9 built-in Kotlin follows compileOptions for jvmTarget; the old
+    // kotlinOptions block no longer exists in this AGP version.
 
     lint {
         abortOnError false
@@ -70,4 +105,37 @@ dependencies {
     // (and ours) are annotated with the androidx nullability markers. Non-transitive so
     // that kotlin-stdlib, which annotation-jvm pulls in, never reaches this APK.
     compileOnly('androidx.annotation:annotation-jvm:1.10.0') { transitive = false }
+
+    // Settings app side: binder to the framework, for remote preferences and scope.
+    // The settings deliberately live ONLY in the framework-managed remote preferences
+    // group - never in this app's own data directory - so a backup restored on another
+    // device carries nothing over.
+    implementation('io.github.libxposed:service:102.0.0') { transitive = false }
+    // service's runtime dependency: the AIDL binder stubs (IXposedService etc.) that
+    // XposedServiceHelper talks to the framework through. Without it the settings app
+    // cannot bind and every switch reports "module not active".
+    implementation('io.github.libxposed:interface:102.0.0') { transitive = false }
+
+    // kotlin.stdlib.default.dependency=false keeps KGP from adding this automatically;
+    // the service library and Compose need it inside the APK. Pinned to the KGP that
+    // AGP 9.1 brings in (2.2.10) so the compiler and the runtime stdlib match.
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.2.10'
+
+    // Settings UI: Compose + Material 3 Expressive; dark/light follows the system.
+    // material3 is pinned to 1.5.0-beta02 (overriding the BOM's stable 1.5.0):
+    // the Expressive Switch (wide track, press-to-stretch thumb) only exists in the
+    // beta line. BOTH the shell module and material3-android (where the classes
+    // actually live) must be pinned - pinning the shell alone lets the BOM resolve
+    // the android artifact back to stable 1.5.0.
+    implementation platform('androidx.compose:compose-bom:2026.12.00')
+    implementation('androidx.compose.material3:material3') { version { strictly '1.5.0-beta02' } }
+    implementation('androidx.compose.material3:material3-android') { version { strictly '1.5.0-beta02' } }
+    // The switch-thumb glyphs (Check / Close). The core set already carries both,
+    // so material-icons-extended is not needed.
+    implementation 'androidx.compose.material:material-icons-core'
+    implementation 'androidx.compose.ui:ui'
+    // Not in the Compose BOM: pinned explicitly. ui-tooling-preview and core-ktx
+    // were dropped: this app has no @Preview functions and no androidx.core
+    // extension calls, so both only pulled classes in without being used.
+    implementation 'androidx.activity:activity-compose:1.13.0'
 }

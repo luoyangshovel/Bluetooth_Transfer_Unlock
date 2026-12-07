@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Miceul sababaraha watesan transfer Bluetooth.</string>
+    <string name="status_active">Modul aktip</string>
+    <string name="status_active_desc">Nyambung ka framework LSPosed. Parobihan langsung lumaku, teu perlu restart.</string>
+    <string name="status_inactive">Modul teu aktip</string>
+    <string name="status_inactive_desc">Aktipkeun modul jeung scope-na dina LSPosed, teras buka deui layar ieu.</string>
+    <string name="feature_receive_title">Buka wates jenis nampa Bluetooth</string>
+    <string name="feature_receive_desc">Nampa transfer Bluetooth asup ti jenis MIME naon baé, teu ngan daptar stok.</string>
+    <string name="feature_send_title">Buka wates ngirim Bluetooth sarta munculkeun Bluetooth di share sheet</string>
+    <string name="feature_send_desc">Kirim file naon baé ngaliwatan Bluetooth, sahingga ti layar anu nyaring dumasar jenis file, sarta nambahkeun baris Bluetooth di share sheet pikeun sadaya jenis file. Perlu restart sistem sangkan lumaku.</string>
+    <string name="feature_discoverable_title">Langgeng bisa kapanggih</string>
+    <string name="feature_discoverable_desc">Anggkeun Bluetooth tetep bisa kapanggih tanpa muka kaca pasangan, tanpa wates waktos.</string>
+    <string name="toast_scope_missing">Heula tandéan %1$s dina scope LSPosed</string>
+    <string name="toast_not_activated">Modul can diaktipkeun dina LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Setélan</string>
+    <string name="nav_about">Ngeunaan</string>
+    <string name="about_version_title">Versi ayeuna</string>
+    <string name="about_project_title">Kaca proyék</string>
+    <string name="about_open_failed">Euweuh app anu bisa muka link ieu</string>
+    <string name="update_latest_title">Versi panganyarna</string>
+    <string name="update_tap_check">Toél pikeun mariksa di GitHub</string>
+    <string name="update_checking">Mariksa…</string>
+    <string name="update_available">%1$s, toél pikeun ngunduh</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Toél pikeun masang</string>
+    <string name="update_need_permission">Butuh idin masang, toél pikeun ngidinan</string>
+    <string name="update_failed">Mariksa gagal, toél pikeun nyoba deui</string>
+    <string name="update_install_failed">Euweuh installer pikeun file ieu</string>
+</resources>

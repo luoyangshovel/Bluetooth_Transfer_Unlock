@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Usuwa niektóre ograniczenia transferu Bluetooth.</string>
+
+    <string name="status_active">Moduł aktywny</string>
+    <string name="status_active_desc">Połączono ze strukturą LSPosed. Przełączniki działają od razu, bez ponownego uruchomienia.</string>
+    <string name="status_inactive">Moduł nieaktywny</string>
+    <string name="status_inactive_desc">Włącz moduł i jego zakres w LSPosed, a następnie otwórz ten ekran ponownie.</string>
+
+    <string name="feature_receive_title">Odbieraj pliki dowolnego typu</string>
+    <string name="feature_receive_desc">Przyjmuje przychodzące transfery Bluetooth każdego typu MIME, nie tylko listę domyślną.</string>
+    <string name="feature_send_title">Wysyłaj pliki dowolnego typu</string>
+    <string name="feature_send_desc">Wysyła przez Bluetooth dowolne pliki, nawet tam, gdzie typ pliku jest filtrowany.</string>
+    <string name="feature_discoverable_title">Zawsze widoczny</string>
+    <string name="feature_discoverable_desc">Pozostaje widoczny bez otwierania ekranu parowania i bez limitu czasu.</string>
+
+    <string name="toast_scope_missing">Najpierw zaznacz %1$s w zakresie LSPosed</string>
+    <string name="toast_not_activated">Moduł nie jest włączony w LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Ustawienia</string>
+    <string name="nav_about">O aplikacji</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Bieżąca wersja</string>
+    <string name="about_project_title">Strona projektu</string>
+    <string name="about_open_failed">Żadna aplikacja nie może otworzyć tego linku</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Najnowsza wersja</string>
+    <string name="update_tap_check">Dotknij, aby sprawdzić na GitHubie</string>
+    <string name="update_checking">Sprawdzanie…</string>
+    <string name="update_available">%1$s, dotknij, aby pobrać</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Dotknij, aby zainstalować</string>
+    <string name="update_need_permission">Wymagane uprawnienie do instalacji, dotknij, aby zezwolić</string>
+    <string name="update_failed">Sprawdzanie nieudane, dotknij, aby ponowić</string>
+    <string name="update_install_failed">Brak instalatora dla tego pliku</string>
+</resources>

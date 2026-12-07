@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">برخی از محدودیت‌های انتقال بلوتوث را برمی‌دارد.</string>
+    <string name="status_active">ماژول فعال</string>
+    <string name="status_active_desc">به چارچوب LSPosed متصل است. تغییرات فوراً اعمال می‌شوند، نیازی به راه‌اندازی مجدد نیست.</string>
+    <string name="status_inactive">ماژول فعال نیست</string>
+    <string name="status_inactive_desc">ماژول و محدوده آن را در LSPosed فعال کنید، سپس این صفحه را دوباره باز کنید.</string>
+    <string name="feature_receive_title">باز کردن محدودیت نوع دریافت بلوتوث</string>
+    <string name="feature_receive_desc">هر نوع MIME از انتقال ورودی بلوتوث را بپذیرید، نه فقط فهرست پیش‌فرض.</string>
+    <string name="feature_send_title">باز کردن محدودیت ارسال بلوتوث و نمایش بلوتوث در برگه اشتراک</string>
+    <string name="feature_send_desc">هر فایلی را از طریق بلوتوث بفرستید، حتی از صفحه‌هایی که بر اساس نوع فایل فیلتر می‌کنند، و ردیف بلوتوث را برای هر نوع فایل به برگه اشتراک اضافه کنید. برای اعمال، راه‌اندازی مجدد سیستم لازم است.</string>
+    <string name="feature_discoverable_title">همیشه قابل کشف</string>
+    <string name="feature_discoverable_desc">بلوتوث را بدون باز کردن صفحه جفت‌شدن قابل کشف نگه دارید، بدون محدودیت زمانی.</string>
+    <string name="toast_scope_missing">ابتدا %1$s را در محدوده LSPosed علامت بزنید</string>
+    <string name="toast_not_activated">ماژول در LSPosed فعال نیست</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_about">درباره</string>
+    <string name="about_version_title">نسخه فعلی</string>
+    <string name="about_project_title">صفحه پروژه</string>
+    <string name="about_open_failed">هیچ برنامه‌ای نمی‌تواند این پیوند را باز کند</string>
+    <string name="update_latest_title">آخرین نسخه</string>
+    <string name="update_tap_check">برای بررسی در GitHub ضربه بزنید</string>
+    <string name="update_checking">در حال بررسی…</string>
+    <string name="update_available">%1$s، برای دانلود ضربه بزنید</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">برای نصب ضربه بزنید</string>
+    <string name="update_need_permission">مجوز نصب لازم است، برای اجازه ضربه بزنید</string>
+    <string name="update_failed">بررسی ناموفق بود، برای تلاش مجدد ضربه بزنید</string>
+    <string name="update_install_failed">نصاب‌ای برای این فایل موجود نیست</string>
+</resources>

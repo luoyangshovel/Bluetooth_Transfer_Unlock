@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ব্লুটুথ স্থানান্তরের কিছু সীমাবদ্ধতা দূর করে।</string>
+    <string name="status_active">মডিউল সক্রিয়</string>
+    <string name="status_active_desc">LSPosed ফ্রেমওয়ার্কের সাথে সংযুক্ত। পরিবর্তনগুলি সাথে সাথে প্রযোজ্য, পুনরায় চালুর প্রয়োজন নেই।</string>
+    <string name="status_inactive">মডিউল সক্রিয় নয়</string>
+    <string name="status_inactive_desc">LSPosed-এ মডিউল ও এর স্কোপ সক্রিয় করুন, তারপর এই স্ক্রিনটি আবার খুলুন।</string>
+    <string name="feature_receive_title">ব্লুটুথ গ্রহণের ধরনের সীমা আনলক করুন</string>
+    <string name="feature_receive_desc">শুধু স্টক তালিকা নয়, যেকোনো MIME ধরনের ইনকামিং ব্লুটুথ ট্রান্সফার গ্রহণ করুন।</string>
+    <string name="feature_send_title">ব্লুটুথ প্রেরণের সীমা আনলক করুন এবং শেয়ার শিটে ব্লুটুথ দেখান</string>
+    <string name="feature_send_desc">ফাইল ধরন অনুযায়ী ফিল্টার করা স্ক্রিন থেকেও যেকোনো ফাইল ব্লুটুথে পাঠান, এবং শেয়ার শিটে সব ফাইল ধরনের জন্য ব্লুটুথ সারি যোগ করুন। কার্যকর হতে সিস্টেম পুনরায় চালু করা প্রয়োজন।</string>
+    <string name="feature_discoverable_title">সবসময় সনাক্তযোগ্য</string>
+    <string name="feature_discoverable_desc">পেয়ারিং পেজ না খুলেই ব্লুটুথ সনাক্তযোগ্য রাখুন, কোনো টাইমআউট ছাড়াই।</string>
+    <string name="toast_scope_missing">প্রথমে LSPosed স্কোপে %1$s টিক দিন</string>
+    <string name="toast_not_activated">মডিউলটি LSPosed-এ সক্রিয় নয়</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_about">সম্পর্কে</string>
+    <string name="about_version_title">বর্তমান সংস্করণ</string>
+    <string name="about_project_title">প্রকল্প পেজ</string>
+    <string name="about_open_failed">এই লিংক খোলার কোনো অ্যাপ নেই</string>
+    <string name="update_latest_title">সর্বশেষ সংস্করণ</string>
+    <string name="update_tap_check">GitHub-এ পরীক্ষা করতে ট্যাপ করুন</string>
+    <string name="update_checking">পরীক্ষা চলছে…</string>
+    <string name="update_available">%1$s, ডাউনলোড করতে ট্যাপ করুন</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ইনস্টল করতে ট্যাপ করুন</string>
+    <string name="update_need_permission">ইনস্টলের অনুমতি প্রয়োজন, অনুমতি দিতে ট্যাপ করুন</string>
+    <string name="update_failed">পরীক্ষা ব্যর্থ, আবার চেষ্টা করতে ট্যাপ করুন</string>
+    <string name="update_install_failed">এই ফাইলের জন্য কোনো ইনস্টলার নেই</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ដោះការរឹតត្រឹមមួយចំនួននៃការផ្ទេរតាម Bluetooth។</string>
+    <string name="status_active">ម៉ូឌុលសកម្ម</string>
+    <string name="status_active_desc">ភ្ជាប់ទៅកាន់ក្របខណ្ឌ LSPosed។ ការផ្លាស់ប្តូរមានប្រសិទ្ធភាពភ្លាមៗ មិនចាំបាច់ចាប់ផ្តើមឡើងវិញទេ។</string>
+    <string name="status_inactive">ម៉ូឌុលមិនសកម្ម</string>
+    <string name="status_inactive_desc">បើកម៉ូឌុលនិងវិសាលភាពរបស់វាក្នុង LSPosed រួចបើកអេក្រង់នេះម្តងទៀត។</string>
+    <string name="feature_receive_title">ដោះសោការកំហិតប្រភេទទទួលប្លូធូធ</string>
+    <string name="feature_receive_desc">ទទួលការផ្ទេរប្លូធូធចូលនៃប្រភេទ MIME ណាមួយ មិនមែនតែបញ្ជីដើមប៉ុណ្ណោះទេ។</string>
+    <string name="feature_send_title">ដោះសោការកំហិតផ្ញើប្លូធូធ និងបង្ហាញប្លូធូធក្នុងសន្លឹកចែករំលែក</string>
+    <string name="feature_send_desc">ផ្ញើឯកសារណាមួយតាមប្លូធូធ សូម្បីពីអេក្រង់ដែលច្រោះតាមប្រភេទឯកសារ និងបន្ថែមជួរប្លូធូធក្នុងសន្លឹកចែករំលែកសម្រាប់ប្រភេទឯកសារទាំងអស់។ ត្រូវការចាប់ផ្តើមប្រព័ន្ធឡើងវិញដើម្បីមានប្រសិទ្ធភាព។</string>
+    <string name="feature_discoverable_title">រកឃើញគ្រប់ពេល</string>
+    <string name="feature_discoverable_desc">រក្សាប្លូធូធអាចរកឃើញដោយមិនបើកទំព័រភ្ជាប់ ដោយគ្មានការកំណត់ពេល។</string>
+    <string name="toast_scope_missing">ដំបូងសូមជ្រើស %1$s ក្នុងវិសាលភាព LSPosed</string>
+    <string name="toast_not_activated">ម៉ូឌុលមិនបានបើកក្នុង LSPosed ទេ</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ការកំណត់</string>
+    <string name="nav_about">អំពី</string>
+    <string name="about_version_title">កំណែបច្ចុប្បន្ន</string>
+    <string name="about_project_title">ទំព័រគម្រោង</string>
+    <string name="about_open_failed">គ្មានកម្មវិធីណាអាចបើកតំណនេះបានទេ</string>
+    <string name="update_latest_title">កំណែថ្មីបំផុត</string>
+    <string name="update_tap_check">ប៉ះដើម្បីពិនិត្យលើ GitHub</string>
+    <string name="update_checking">កំពុងពិនិត្យ…</string>
+    <string name="update_available">%1$s ប៉ះដើម្បីទាញយក</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ប៉ះដើម្បីដំឡើង</string>
+    <string name="update_need_permission">ត្រូវការសិទ្ធិដំឡើង ប៉ះដើម្បីអនុញ្ញាត</string>
+    <string name="update_failed">ការពិនិត្យបរាជ័យ ប៉ះដើម្បីព្យាយាមម្តងទៀត</string>
+    <string name="update_install_failed">គ្មានកម្មវិធីដំឡើងសម្រាប់ឯកសារនេះទេ</string>
+</resources>

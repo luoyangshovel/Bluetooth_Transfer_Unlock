@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Heft enkele Bluetooth-overdrachtsbeperkingen op.</string>
+
+    <string name="status_active">Module actief</string>
+    <string name="status_active_desc">Verbonden met het LSPosed-framework. Schakelaars werken direct, zonder herstart.</string>
+    <string name="status_inactive">Module niet actief</string>
+    <string name="status_inactive_desc">Schakel de module en het bereik in via LSPosed en open dit scherm opnieuw.</string>
+
+    <string name="feature_receive_title">Bestanden van elk type ontvangen</string>
+    <string name="feature_receive_desc">Accepteert inkomende Bluetooth-overdrachten van elk MIME-type, niet alleen de standaardlijst.</string>
+    <string name="feature_send_title">Bestanden van elk type verzenden</string>
+    <string name="feature_send_desc">Verstuurt elk bestand via Bluetooth, ook op schermen die op type filteren.</string>
+    <string name="feature_discoverable_title">Altijd zichtbaar</string>
+    <string name="feature_discoverable_desc">Blijft zichtbaar zonder het koppelingsscherm te openen en zonder tijdslimiet.</string>
+
+    <string name="toast_scope_missing">Vink eerst %1$s aan in het LSPosed-bereik</string>
+    <string name="toast_not_activated">Module is niet ingeschakeld in LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Systeem (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Instellingen</string>
+    <string name="nav_about">Over</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Huidige versie</string>
+    <string name="about_project_title">Projectpagina</string>
+    <string name="about_open_failed">Geen app kan deze link openen</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Nieuwste versie</string>
+    <string name="update_tap_check">Tik om op GitHub te controleren</string>
+    <string name="update_checking">Controleren…</string>
+    <string name="update_available">%1$s, tik om te downloaden</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tik om te installeren</string>
+    <string name="update_need_permission">Installatiemachtiging vereist, tik om toe te staan</string>
+    <string name="update_failed">Controleren mislukt, tik om opnieuw te proberen</string>
+    <string name="update_install_failed">Geen installatieprogramma voor dit bestand</string>
+</resources>

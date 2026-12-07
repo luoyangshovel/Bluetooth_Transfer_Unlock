@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Elimina algunas restricciones de transferencia Bluetooth.</string>
+    <string name="status_active">Módulo activo</string>
+    <string name="status_active_desc">Conectado al framework LSPosed. Los cambios se aplican al instante, sin reiniciar.</string>
+    <string name="status_inactive">Módulo inactivo</string>
+    <string name="status_inactive_desc">Activa el módulo y su ámbito en LSPosed y vuelve a abrir esta pantalla.</string>
+    <string name="feature_receive_title">Recibir cualquier tipo de archivo</string>
+    <string name="feature_receive_desc">Acepta transferencias Bluetooth entrantes de cualquier tipo MIME, no solo la lista original.</string>
+    <string name="feature_send_title">Enviar cualquier tipo de archivo</string>
+    <string name="feature_send_desc">Envía cualquier archivo por Bluetooth, incluso en pantallas que filtran por tipo.</string>
+    <string name="feature_discoverable_title">Siempre visible</string>
+    <string name="feature_discoverable_desc">Permanece visible sin abrir la pantalla de emparejamiento y sin límite de tiempo.</string>
+    <string name="toast_scope_missing">Marca primero %1$s en el ámbito de LSPosed</string>
+    <string name="toast_not_activated">El módulo no está activo en LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Sistema (system / android)</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_about">Acerca de</string>
+    <string name="about_version_title">Versión actual</string>
+    <string name="about_project_title">Página del proyecto</string>
+    <string name="about_open_failed">Ninguna aplicación puede abrir este enlace</string>
+    <string name="update_latest_title">Última versión</string>
+    <string name="update_tap_check">Tocá para comprobar en GitHub</string>
+    <string name="update_checking">Comprobando…</string>
+    <string name="update_available">%1$s, tocá para descargar</string>
+    <string name="update_progress">%1$d %%</string>
+    <string name="update_ready">Tocá para instalar</string>
+    <string name="update_need_permission">Se necesita permiso de instalación, tocá para permitirlo</string>
+    <string name="update_failed">Error al comprobar, tocá para reintentar</string>
+    <string name="update_install_failed">No hay instalador disponible para este archivo</string>
+</resources>

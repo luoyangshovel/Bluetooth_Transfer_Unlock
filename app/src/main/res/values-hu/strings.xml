@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Eltávolít néhány Bluetooth-átviteli korlátozást.</string>
+    <string name="status_active">Modul aktív</string>
+    <string name="status_active_desc">Kapcsolódva az LSPosed keretrendszerhez. A módosítások azonnal életbe lépnek, újraindítás nem szükséges.</string>
+    <string name="status_inactive">Modul nem aktív</string>
+    <string name="status_inactive_desc">Engedélyezze a modult és annak hatókörét az LSPosedban, majd nyissa meg újra ezt a képernyőt.</string>
+    <string name="feature_receive_title">Bluetooth-fogadási típuskorlátok feloldása</string>
+    <string name="feature_receive_desc">Fogadjon bejövő Bluetooth-átviteleket bármilyen MIME-típussal, nem csak a gyári listán szereplőket.</string>
+    <string name="feature_send_title">Bluetooth-küldési korlátok feloldása és Bluetooth megjelenítése a megosztópanelen</string>
+    <string name="feature_send_desc">Küldjön bármilyen fájlt Bluetooth-on, még a fájltípus szerint szűrő képernyőkről is, és adjon Bluetooth-sort a megosztópanelhoz minden fájltípushoz. A életbe lépéshez rendszerújraindítás szükséges.</string>
+    <string name="feature_discoverable_title">Mindig felderíthető</string>
+    <string name="feature_discoverable_desc">Tartsa a Bluetooth-t felderíthetővé a párosítási oldal megnyitása nélkül, időkorlát nélkül.</string>
+    <string name="toast_scope_missing">Először jelölje be a(z) %1$s elemet az LSPosed hatókörben</string>
+    <string name="toast_not_activated">A modul nincs engedélyezve az LSPosedban</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Beállítások</string>
+    <string name="nav_about">Névjegy</string>
+    <string name="about_version_title">Jelenlegi verzió</string>
+    <string name="about_project_title">Projektoldal</string>
+    <string name="about_open_failed">Egyetlen alkalmazás sem tudja megnyitni ezt a hivatkozást</string>
+    <string name="update_latest_title">Legújabb verzió</string>
+    <string name="update_tap_check">Koppintson a GitHubon való ellenőrzéshez</string>
+    <string name="update_checking">Ellenőrzés…</string>
+    <string name="update_available">%1$s, koppintson a letöltéshez</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Koppintson a telepítéshez</string>
+    <string name="update_need_permission">Telepítési engedély szükséges, koppintson az engedélyezéshez</string>
+    <string name="update_failed">Az ellenőrzés sikertelen, koppintson az újrapróbáláshoz</string>
+    <string name="update_install_failed">Nincs telepítő ehhez a fájlhoz</string>
+</resources>

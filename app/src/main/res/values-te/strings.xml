@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">బ్లూటూత్ బదిలీ యొక్క కొన్ని నియంత్రణలను తొలగిస్తుంది.</string>
+    <string name="status_active">మాడ్యూల్ క్రియాశీలం</string>
+    <string name="status_active_desc">LSPosed ఫ్రేమ్‌వర్క్‌కు కనెక్ట్ అయింది. మార్పులు వెంటనే వర్తిస్తాయి, పునఃప్రారంభం అవసరం లేదు.</string>
+    <string name="status_inactive">మాడ్యూల్ క్రియాశీలం కాదు</string>
+    <string name="status_inactive_desc">LSPosed‌లో మాడ్యూల్ మరియు దాని స్కోప్‌ను ప్రారంభించండి, ఆపై ఈ స్క్రీన్‌ను మళ్లీ తెరవండి.</string>
+    <string name="feature_receive_title">బ్లూటూత్ స్వీకరణ రకం పరిమితులను అన్‌లాక్ చేయండి</string>
+    <string name="feature_receive_desc">స్టాక్ జాబితా మాత్రమే కాకుండా, ఏ MIME రకమైన ఇన్‌కమింగ్ బ్లూటూత్ బదిలీనైనా స్వీకరించండి.</string>
+    <string name="feature_send_title">బ్లూటూత్ పంపించే పరిమితులను అన్‌లాక్ చేయండి మరియు షేర్ షీట్‌లో బ్లూటూత్ చూపండి</string>
+    <string name="feature_send_desc">ఫైల్ రకం ప్రకారం ఫిల్టర్ చేసే స్క్రీన్‌ల నుండి కూడా ఏ ఫైల్‌నైనా బ్లూటూత్ ద్వారా పంపండి, మరియు షేర్ షీట్‌లో అన్ని ఫైల్ రకాలకు బ్లూటూత్ వరుసను జోడించండి. అమలు కావడానికి సిస్టమ్ పునఃప్రారంభం అవసరం.</string>
+    <string name="feature_discoverable_title">ఎల్లప్పుడూ కనిపించేది</string>
+    <string name="feature_discoverable_desc">జత చేయు పేజీ తెరవకుండానే బ్లూటూత్ కనిపించేలా ఉంచండి, సమయం పరిమితి లేదు.</string>
+    <string name="toast_scope_missing">మొదట LSPosed స్కోప్‌లో %1$s ఎంచుకోండి</string>
+    <string name="toast_not_activated">మాడ్యూల్ LSPosed‌లో ప్రారంభించబడలేదు</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">సెట్టింగ్‌లు</string>
+    <string name="nav_about">గురించి</string>
+    <string name="about_version_title">ప్రస్తుత సంస్కరణ</string>
+    <string name="about_project_title">ప్రాజెక్ట్ పేజీ</string>
+    <string name="about_open_failed">ఈ లింక్‌ను తెరిచే యాప్ లేదు</string>
+    <string name="update_latest_title">తాజా సంస్కరణ</string>
+    <string name="update_tap_check">GitHub‌లో తనిఖీ చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="update_checking">తనిఖీ జరుగుతోంది…</string>
+    <string name="update_available">%1$s, డౌన్‌లోడ్ చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ఇన్‌స్టాల్ చేయడానికి ట్యాప్ చేయండి</string>
+    <string name="update_need_permission">ఇన్‌స్టాల్ అనుమతి అవసరం, అనుమతించడానికి ట్యాప్ చేయండి</string>
+    <string name="update_failed">తనిఖీ విఫలమైంది, మళ్లీ ప్రయత్నించడానికి ట్యాప్ చేయండి</string>
+    <string name="update_install_failed">ఈ ఫైల్ కోసం ఇన్‌స్టాలర్ లేదు</string>
+</resources>

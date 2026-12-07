@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Hebt einige Bluetooth-Übertragungsbeschränkungen auf.</string>
+
+    <string name="status_active">Modul aktiv</string>
+    <string name="status_active_desc">Mit dem LSPosed-Framework verbunden. Schalter wirken sofort, ohne Neustart.</string>
+    <string name="status_inactive">Modul nicht aktiv</string>
+    <string name="status_inactive_desc">Aktivieren Sie das Modul und seinen Bereich in LSPosed und öffnen Sie diesen Bildschirm erneut.</string>
+
+    <string name="feature_receive_title">Dateien jedes Typs empfangen</string>
+    <string name="feature_receive_desc">Nimmt eingehende Bluetooth-Übertragungen jedes MIME-Typs an, nicht nur die Standardliste.</string>
+    <string name="feature_send_title">Dateien jedes Typs senden</string>
+    <string name="feature_send_desc">Ermöglicht das Senden beliebiger Dateien per Bluetooth, auch dort, wo der Dateityp gefiltert wird.</string>
+    <string name="feature_discoverable_title">Immer sichtbar</string>
+    <string name="feature_discoverable_desc">Bleibt ohne Öffnen der Kopplungsseite sichtbar, ohne Zeitlimit.</string>
+
+    <string name="toast_scope_missing">Aktivieren Sie zuerst %1$s im LSPosed-Bereich</string>
+    <string name="toast_not_activated">Modul ist in LSPosed nicht aktiviert</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Einstellungen</string>
+    <string name="nav_about">Über</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Aktuelle Version</string>
+    <string name="about_project_title">Projekt-Startseite</string>
+    <string name="about_open_failed">Keine App kann diesen Link öffnen</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Neueste Version</string>
+    <string name="update_tap_check">Zum Prüfen auf GitHub tippen</string>
+    <string name="update_checking">Prüfen…</string>
+    <string name="update_available">%1$s, zum Herunterladen tippen</string>
+    <string name="update_progress">%1$d %%</string>
+    <string name="update_ready">Zum Installieren tippen</string>
+    <string name="update_need_permission">Installationsberechtigung erforderlich, zum Erlauben tippen</string>
+    <string name="update_failed">Prüfung fehlgeschlagen, zum Wiederholen tippen</string>
+    <string name="update_install_failed">Kein Installationsprogramm für diese Datei verfügbar</string>
+</resources>

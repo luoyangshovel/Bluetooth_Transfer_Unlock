@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Yesusa ezinye izinkinga zokudluliswa kwe-Bluetooth.</string>
+    <string name="status_active">Imodyuli iyasebenza</string>
+    <string name="status_active_desc">Ixhunywe kumethemba ye-LSPosed. izinguquko zisebenza ngokushesha, akudingi ukuthi uphinde uqale kabusha.</string>
+    <string name="status_inactive">Imodyuli ayisebenzi</string>
+    <string name="status_inactive_desc">Nika amandla imodyuli nomkhawulo wayo ku-LSPosed, bese uvula kabusha lesi sikrini.</string>
+    <string name="feature_receive_title">Vula imikhawulo yokuhlobo lokwamukela i-Bluetooth</string>
+    <string name="feature_receive_desc">Amukela ukudluliselwa kwe-Bluetooth okungena noma yiluphi uhlobo lwe-MIME, hhayi kuphela uhlu oluzenzakalelayo.</string>
+    <string name="feature_send_title">Vula imikhawulo yokuthumela i-Bluetooth futhi ubonise i-Bluetooth ekhasini lokwabelana</string>
+    <string name="feature_send_desc">Thumela noma yiluphi ifayela nge-Bluetooth, nakhu kusuka kuzikrini ezihlunga ngehlobo lwefayela, futhi wengeze umugqa we-Bluetooth ekhasini lokwabelana zonke izinhlobo zamafayela. Kudinga ukuthi qale kabusha isistimu ukuze kusebenze.</string>
+    <string name="feature_discoverable_title">Ingatholakala njalo</string>
+    <string name="feature_discoverable_desc">Gcina i-Bluetooth engatholakala ngaphandle kokuvula ikhasi lokuhlanganisa, ngaphandle kwesikhathi esiphelile.</string>
+    <string name="toast_scope_missing">Qala ukhetha %1$s emkhawulweni we-LSPosed</string>
+    <string name="toast_not_activated">Imodyuli ayinikezwanga amandla ku-LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Izilungiselelo</string>
+    <string name="nav_about">Mayelana</string>
+    <string name="about_version_title">Inguqulo yamanje</string>
+    <string name="about_project_title">Ikhasi lephrojekthi</string>
+    <string name="about_open_failed">Ayikho i-app engakwazi ukuvula leli xhumanisi</string>
+    <string name="update_latest_title">Inguqulo yakamuva</string>
+    <string name="update_tap_check">Thephu ukuhlola ku-GitHub</string>
+    <string name="update_checking">Iyahola…</string>
+    <string name="update_available">%1$s, thephu ukulanda</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Thephu ukufaka</string>
+    <string name="update_need_permission">Kudingwa imvume yokufaka, thephu ukuvumela</string>
+    <string name="update_failed">Ukuhlola kuhlulekile, thephu ukuzama futhi</string>
+    <string name="update_install_failed">Ayikho i-installer etholakalayo yaleli fayela</string>
+</resources>

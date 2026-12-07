@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Αφαιρεί ορισμένους περιορισμούς μεταφοράς Bluetooth.</string>
+    <string name="status_active">Η μονάδα είναι ενεργή</string>
+    <string name="status_active_desc">Συνδεδεμένη με το πλαίσιο LSPosed. Οι αλλαγές εφαρμόζονται αμέσως, δεν χρειάζεται επανεκκίνηση.</string>
+    <string name="status_inactive">Η μονάδα δεν είναι ενεργή</string>
+    <string name="status_inactive_desc">Ενεργοποιήστε τη μονάδα και το εύρος της στο LSPosed και ανοίξτε ξανά αυτήν την οθόνη.</string>
+    <string name="feature_receive_title">Ξεκλείδωμα περιορισμών τύπου λήψης Bluetooth</string>
+    <string name="feature_receive_desc">Αποδοχή εισερχόμενων μεταφορών Bluetooth κάθε τύπου MIME, όχι μόνο της προεπιλεγμένης λίστας.</string>
+    <string name="feature_send_title">Ξεκλείδωμα περιορισμών αποστολής Bluetooth και εμφάνιση του Bluetooth στο φύλλο κοινής χρήσης</string>
+    <string name="feature_send_desc">Αποστολή οποιουδήποτε αρχείου μέσω Bluetooth, ακόμα και από οθόνες που φιλτράρουν ανά τύπο αρχείου, και προσθήκη γραμμής Bluetooth στο φύλλο κοινής χρήσης για όλους τους τύπους αρχείων. Απαιτείται επανεκκίνηση του συστήματος.</string>
+    <string name="feature_discoverable_title">Πάντα ανιχνεύσιμο</string>
+    <string name="feature_discoverable_desc">Διατήρηση του Bluetooth ανιχνεύσιμου χωρίς άνοιγμα της σελίδας σύζευξης, χωρίς χρονικό όριο.</string>
+    <string name="toast_scope_missing">Πρώτα επιλέξτε το %1$s στο εύρος LSPosed</string>
+    <string name="toast_not_activated">Η μονάδα δεν είναι ενεργοποιημένη στο LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+    <string name="nav_about">Σχετικά</string>
+    <string name="about_version_title">Τρέχουσα έκδοση</string>
+    <string name="about_project_title">Σελίδα έργου</string>
+    <string name="about_open_failed">Καμία εφαρμογή δεν μπορεί να ανοίξει αυτόν τον σύνδεσμο</string>
+    <string name="update_latest_title">Τελευταία έκδοση</string>
+    <string name="update_tap_check">Πατήστε για έλεγχο στο GitHub</string>
+    <string name="update_checking">Γίνεται έλεγχος…</string>
+    <string name="update_available">%1$s, πατήστε για λήψη</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Πατήστε για εγκατάσταση</string>
+    <string name="update_need_permission">Απαιτείται άδεια εγκατάστασης, πατήστε για να επιτρέψετε</string>
+    <string name="update_failed">Ο έλεγχος απέτυχε, πατήστε για επανάληψη</string>
+    <string name="update_install_failed">Δεν υπάρχει διαθέσιμος πρόγραμμα εγκατάστασης για αυτό το αρχείο</string>
+</resources>

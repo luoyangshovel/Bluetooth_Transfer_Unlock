@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth transferentzia-murrizketen batzuk kentzen ditu.</string>
+    <string name="status_active">Modulua aktibo</string>
+    <string name="status_active_desc">LSPosed framework-arekin konektatuta. Aldaketak berehala aplikatzen dira, berrabiarazi beharrik gabe.</string>
+    <string name="status_inactive">Modulua ez dago aktibo</string>
+    <string name="status_inactive_desc">Gaitu modulua eta bere esparrua LSPosed-en, eta ireki berriro pantaila hau.</string>
+    <string name="feature_receive_title">Desblokeatu Bluetooth harrerako mota-mugak</string>
+    <string name="feature_receive_desc">Onartu sarrerako Bluetooth transferentziak edozein MIME motarekin, ez bakarrik stock zerrendarekin.</string>
+    <string name="feature_send_title">Desblokeatu Bluetooth bidalketa-mugak eta erakutsi Bluetooth partekatzeko orrian</string>
+    <string name="feature_send_desc">Bidali edozein fitxategi Bluetooth bidez, fitxategi motagatik iragazten duten pantailatatik ere, eta gehitu Bluetooth errenkada partekatzeko orrian fitxategi mota guztietarako. Sistemaren berrabiaraztea behar da.</string>
+    <string name="feature_discoverable_title">Beti antzemangarri</string>
+    <string name="feature_discoverable_desc">Mantendu Bluetooth antzemangarri parekatze-orria ireki gabe, denbora-mugarik gabe.</string>
+    <string name="toast_scope_missing">Markatu lehenik %1$s LSPosed esparruan</string>
+    <string name="toast_not_activated">Modulua ez dago gaituta LSPosed-en</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Ezarpenak</string>
+    <string name="nav_about">Honi buruz</string>
+    <string name="about_version_title">Uneko bertsioa</string>
+    <string name="about_project_title">Proiektuaren orria</string>
+    <string name="about_open_failed">Ez dago esteka hau ireki dezakeen aplikaziorik</string>
+    <string name="update_latest_title">Azken bertsioa</string>
+    <string name="update_tap_check">Ukitu GitHub-en egiaztatzeko</string>
+    <string name="update_checking">Egiaztatzen…</string>
+    <string name="update_available">%1$s, ukitu deskargatzeko</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Ukitu instalatzeko</string>
+    <string name="update_need_permission">Instalazio-baimena behar da, ukitu baimena emateko</string>
+    <string name="update_failed">Egiaztapenak huts egin du, ukitu berriro saiatzeko</string>
+    <string name="update_install_failed">Ez dago instalatzailerik erabilgarri fitxategi honetarako</string>
+</resources>

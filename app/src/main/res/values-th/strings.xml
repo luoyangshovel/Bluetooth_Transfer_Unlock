@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ปลดล็อกข้อจำกัดบางส่วนของการส่งไฟล์ผ่านบลูทูธ</string>
+
+    <string name="status_active">โมดูลทำงานอยู่</string>
+    <string name="status_active_desc">เชื่อมต่อกับเฟรมเวิร์ก LSPosed แล้ว สวิตช์มีผลทันทีโดยไม่ต้องรีสตาร์ท</string>
+    <string name="status_inactive">โมดูลไม่ทำงาน</string>
+    <string name="status_inactive_desc">เปิดใช้โมดูลและขอบเขตใน LSPosed แล้วเปิดหน้านี้อีกครั้ง</string>
+
+    <string name="feature_receive_title">รับไฟล์ทุกประเภท</string>
+    <string name="feature_receive_desc">ยอมรับการโอนเข้าผ่านบลูทูธทุกชนิด MIME ไม่จำกัดเฉพาะรายการเริ่มต้น</string>
+    <string name="feature_send_title">ส่งไฟล์ทุกประเภท</string>
+    <string name="feature_send_desc">ส่งไฟล์ใดก็ได้ผ่านบลูทูธ แม้ในหน้าที่กรองตามชนิดไฟล์</string>
+    <string name="feature_discoverable_title">ถูกค้นพบเสมอ</string>
+    <string name="feature_discoverable_desc">คงสถานะถูกค้นพบไว้โดยไม่ต้องเปิดหน้าจับคู่และไม่มีการหมดเวลา</string>
+
+    <string name="toast_scope_missing">เลือก %1$s ในขอบเขตของ LSPosed ก่อน</string>
+    <string name="toast_not_activated">โมดูลยังไม่เปิดใช้ใน LSPosed</string>
+    <string name="scope_name_bluetooth">บลูทูธ (com.android.bluetooth)</string>
+    <string name="scope_name_system">ระบบ (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">การตั้งค่า</string>
+    <string name="nav_about">เกี่ยวกับ</string>
+
+    <!-- About page -->
+    <string name="about_version_title">เวอร์ชันปัจจุบัน</string>
+    <string name="about_project_title">หน้าโปรเจกต์</string>
+    <string name="about_open_failed">ไม่มีแอปที่เปิดลิงก์นี้ได้</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">เวอร์ชันล่าสุด</string>
+    <string name="update_tap_check">แตะเพื่อตรวจสอบบน GitHub</string>
+    <string name="update_checking">กำลังตรวจสอบ…</string>
+    <string name="update_available">%1$s แตะเพื่อดาวน์โหลด</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">แตะเพื่อติดตั้ง</string>
+    <string name="update_need_permission">ต้องมีสิทธิ์การติดตั้ง แตะเพื่ออนุญาต</string>
+    <string name="update_failed">ตรวจสอบไม่สำเร็จ แตะเพื่อลองอีกครั้ง</string>
+    <string name="update_install_failed">ไม่มีตัวติดตั้งสำหรับไฟล์นี้</string>
+</resources>

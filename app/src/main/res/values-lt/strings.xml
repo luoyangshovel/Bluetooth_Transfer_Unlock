@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Pašalina kai kurias Bluetooth perkėlimo apribojimus.</string>
+    <string name="status_active">Modulis aktyvus</string>
+    <string name="status_active_desc">Prisijungta prie „LSPosed“ karkaso. Pakeitimai įsigalioja iškart, paleisti iš naujo nereikia.</string>
+    <string name="status_inactive">Modulis neaktyvus</string>
+    <string name="status_inactive_desc">Įjunkite modulį ir jo aprėptį „LSPosed“, tada vėl atidarykite šį ekraną.</string>
+    <string name="feature_receive_title">Atrakinkite „Bluetooth“ priėmimo tipo apribojimus</string>
+    <string name="feature_receive_desc">Priimkite gaunamus „Bluetooth“ perdavimus su bet kokiu MIME tipu, ne tik numatytajame sąraše.</string>
+    <string name="feature_send_title">Atrakinkite „Bluetooth“ siuntimo apribojimus ir rodykite „Bluetooth“ bendrinimo lape</string>
+    <string name="feature_send_desc">Siųskite bet kokį failą per „Bluetooth“, net iš ekranų, filtruojančių pagal failo tipą, ir pridėkite „Bluetooth“ eilutę į bendrinimo lapą visiems failų tipams. Reikia paleisti sistemą iš naujo.</string>
+    <string name="feature_discoverable_title">Visada aptinkamas</string>
+    <string name="feature_discoverable_desc">Išlaikykite „Bluetooth“ aptinkamą neatidarant suporavimo puslapio, be laiko limito.</string>
+    <string name="toast_scope_missing">Pirmiausia pažymėkite %1$s „LSPosed“ aprėptyje</string>
+    <string name="toast_not_activated">Modulis neįjungtas „LSPosed“</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Nustatymai</string>
+    <string name="nav_about">Apie</string>
+    <string name="about_version_title">Dabartinė versija</string>
+    <string name="about_project_title">Projekto puslapis</string>
+    <string name="about_open_failed">Nėra programos, galinčios atidaryti šią nuorodą</string>
+    <string name="update_latest_title">Naujausia versija</string>
+    <string name="update_tap_check">Bakstelėkite, kad patikrintumėte „GitHub“</string>
+    <string name="update_checking">Tikrinama…</string>
+    <string name="update_available">%1$s, bakstelėkite atsisiuntimui</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Bakstelėkite diegimui</string>
+    <string name="update_need_permission">Reikia diegimo leidimo, bakstelėkite leidimui suteikti</string>
+    <string name="update_failed">Patikrinimas nepavyko, bakstelėkite pakartotinai</string>
+    <string name="update_install_failed">Nėra šiam failui skirtų diegimo programų</string>
+</resources>

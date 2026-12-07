@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Elimină unele restricții de transfer Bluetooth.</string>
+    <string name="status_active">Modul activ</string>
+    <string name="status_active_desc">Conectat la cadrul LSPosed. Comutatoarele se aplică imediat, nu este nevoie de repornire.</string>
+    <string name="status_inactive">Modul inactiv</string>
+    <string name="status_inactive_desc">Activați modulul și domeniul acestuia în LSPosed, apoi redeschideți acest ecran.</string>
+    <string name="feature_receive_title">Deblocați limitele tipurilor de primire Bluetooth</string>
+    <string name="feature_receive_desc">Acceptați transferuri Bluetooth primite de orice tip MIME, nu doar lista implicită.</string>
+    <string name="feature_send_title">Deblocați limitele de trimitere Bluetooth și afișați Bluetooth în foaia de partajare</string>
+    <string name="feature_send_desc">Trimiteți orice fișier prin Bluetooth, chiar și din ecranele care filtrează după tipul de fișier, și adăugați un rând Bluetooth în foaia de partajare pentru toate tipurile de fișiere. Necesită repornirea sistemului.</string>
+    <string name="feature_discoverable_title">Întotdeauna detectabil</string>
+    <string name="feature_discoverable_desc">Păstrați Bluetooth detectabil fără a deschide pagina de asociere, fără limită de timp.</string>
+    <string name="toast_scope_missing">Bifați mai întâi %1$s în domeniul LSPosed</string>
+    <string name="toast_not_activated">Modulul nu este activat în LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Setări</string>
+    <string name="nav_about">Despre</string>
+    <string name="about_version_title">Versiunea curentă</string>
+    <string name="about_project_title">Pagina proiectului</string>
+    <string name="about_open_failed">Nicio aplicație nu poate deschide acest link</string>
+    <string name="update_latest_title">Cea mai nouă versiune</string>
+    <string name="update_tap_check">Atingeți pentru a verifica pe GitHub</string>
+    <string name="update_checking">Se verifică…</string>
+    <string name="update_available">%1$s, atingeți pentru a descărca</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Atingeți pentru a instala</string>
+    <string name="update_need_permission">Este necesară permisiunea de instalare, atingeți pentru a permite</string>
+    <string name="update_failed">Verificarea a eșuat, atingeți pentru a reîncerca</string>
+    <string name="update_install_failed">Nu există instalator disponibil pentru acest fișier</string>
+</resources>

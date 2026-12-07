@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Премахва някои ограничения за прехвърляне чрез Bluetooth.</string>
+    <string name="status_active">Модулът е активен</string>
+    <string name="status_active_desc">Свързан към LSPosed рамката. Промените се прилагат веднага, не е необходимо рестартиране.</string>
+    <string name="status_inactive">Модулът не е активен</string>
+    <string name="status_inactive_desc">Активирайте модула и обхвата му в LSPosed, след което отворете този екран отново.</string>
+    <string name="feature_receive_title">Отключете ограниченията за типа на получаване чрез Bluetooth</string>
+    <string name="feature_receive_desc">Приемайте входящи Bluetooth прехвърляния от всякакъв MIME тип, не само стандартния списък.</string>
+    <string name="feature_send_title">Отключете ограниченията за изпращане чрез Bluetooth и покажете Bluetooth в листа за споделяне</string>
+    <string name="feature_send_desc">Изпращайте всеки файл чрез Bluetooth, дори от екрани, които филтрират по тип файл, и добавете ред за Bluetooth в листа за споделяне за всички типове файлове. Изисква рестартиране на системата.</string>
+    <string name="feature_discoverable_title">Винаги откриваем</string>
+    <string name="feature_discoverable_desc">Поддържайте Bluetooth откриваем без отваряне на страницата за сдвояване, без временно ограничение.</string>
+    <string name="toast_scope_missing">Първо отбележете %1$s в обхвата на LSPosed</string>
+    <string name="toast_not_activated">Модулът не е активиран в LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_about">Относно</string>
+    <string name="about_version_title">Текуща версия</string>
+    <string name="about_project_title">Страница на проекта</string>
+    <string name="about_open_failed">Нито едно приложение не може да отвори тази връзка</string>
+    <string name="update_latest_title">Най-нова версия</string>
+    <string name="update_tap_check">Докоснете за проверка в GitHub</string>
+    <string name="update_checking">Проверява се…</string>
+    <string name="update_available">%1$s, докоснете за изтегляне</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Докоснете за инсталиране</string>
+    <string name="update_need_permission">Необходимо е разрешение за инсталиране, докоснете за разрешаване</string>
+    <string name="update_failed">Проверката не успя, докоснете за нов опит</string>
+    <string name="update_install_failed">Няма наличен инсталатор за този файл</string>
+</resources>

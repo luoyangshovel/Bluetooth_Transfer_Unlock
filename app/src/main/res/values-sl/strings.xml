@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Odstrani nekatere omejitve prenosa Bluetooth.</string>
+    <string name="status_active">Modul je aktiven</string>
+    <string name="status_active_desc">Povezan z ogrodjem LSPosed. Spremembe se uveljavijo takoj, ponovni zagon ni potreben.</string>
+    <string name="status_inactive">Modul ni aktiven</string>
+    <string name="status_inactive_desc">Omogočite modul in njegov obseg v LSPosedu, nato znova odprite ta zaslon.</string>
+    <string name="feature_receive_title">Odklenite omejitve vrste prejemanja Bluetooth</string>
+    <string name="feature_receive_desc">Prejemajte dohodne prenose Bluetooth katere koli vrste MIME, ne le privzetega seznama.</string>
+    <string name="feature_send_title">Odklenite omejitve pošiljanja Bluetooth in prikažite Bluetooth v listu za deljenje</string>
+    <string name="feature_send_desc">Pošiljajte katero koli datoteko prek Bluetootha, tudi z zaslonov, ki filtrirajo po vrsti datoteke, in dodajte vrstico Bluetooth v list za deljenje za vse vrste datotek. Za uveljavitev je potreben ponovni zagon sistema.</string>
+    <string name="feature_discoverable_title">Vedno odkritljiv</string>
+    <string name="feature_discoverable_desc">Ohranjajte Bluetooth odkritljiv brez odpiranja strani za seznanjanje, brez časovne omejitve.</string>
+    <string name="toast_scope_missing">Najprej potrdite %1$s v obsegu LSPosed</string>
+    <string name="toast_not_activated">Modul ni omogočen v LSPosedu</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="about_version_title">Trenutna različica</string>
+    <string name="about_project_title">Stran projekta</string>
+    <string name="about_open_failed">Nobena aplikacija ne more odpreti te povezave</string>
+    <string name="update_latest_title">Najnovejša različica</string>
+    <string name="update_tap_check">Dotaknite se za preverjanje na GitHubu</string>
+    <string name="update_checking">Preverjanje…</string>
+    <string name="update_available">%1$s, dotaknite se za prenos</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Dotaknite se za namestitev</string>
+    <string name="update_need_permission">Zahtevano je dovoljenje za namestitev, dotaknite se za dovolitev</string>
+    <string name="update_failed">Preverjanje ni uspelo, dotaknite se za ponovni poskus</string>
+    <string name="update_install_failed">Za to datoteko ni na voljo namestitvenega programa</string>
+</resources>

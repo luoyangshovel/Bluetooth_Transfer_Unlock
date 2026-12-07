@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Fjerner noen Bluetooth-overføringsbegrensninger.</string>
+    <string name="status_active">Modul aktiv</string>
+    <string name="status_active_desc">Koblet til LSPosed-rammeverket. Endringer trer i kraft umiddelbart, ingen omstart nødvendig.</string>
+    <string name="status_inactive">Modul ikke aktiv</string>
+    <string name="status_inactive_desc">Aktiver modulen og dens omfang i LSPosed, og åpne denne skjermen på nytt.</string>
+    <string name="feature_receive_title">Lås opp grenser for Bluetooth-mottakstyper</string>
+    <string name="feature_receive_desc">Motta innkommende Bluetooth-overføringer av alle MIME-typer, ikke bare standardlisten.</string>
+    <string name="feature_send_title">Lås opp Bluetooth-sendegrenser og vis Bluetooth i delingsarkivet</string>
+    <string name="feature_send_desc">Send enhver fil via Bluetooth, også fra skjermer som filtrerer etter filtype, og legg til en Bluetooth-rad i delingsarkivet for alle filtyper. Krever omstart av systemet.</string>
+    <string name="feature_discoverable_title">Alltid oppdagbar</string>
+    <string name="feature_discoverable_desc">Hold Bluetooth oppdagbar uten å åpne koblingssiden, uten tidsavbrudd.</string>
+    <string name="toast_scope_missing">Kryss av for %1$s i LSPosed-omfanget først</string>
+    <string name="toast_not_activated">Modulen er ikke aktivert i LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Innstillinger</string>
+    <string name="nav_about">Om</string>
+    <string name="about_version_title">Nåværende versjon</string>
+    <string name="about_project_title">Prosjektside</string>
+    <string name="about_open_failed">Ingen app kan åpne denne lenken</string>
+    <string name="update_latest_title">Nyeste versjon</string>
+    <string name="update_tap_check">Trykk for å sjekke på GitHub</string>
+    <string name="update_checking">Sjekker…</string>
+    <string name="update_available">%1$s, trykk for å laste ned</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Trykk for å installere</string>
+    <string name="update_need_permission">Installasjonstillatelse kreves, trykk for å tillate</string>
+    <string name="update_failed">Sjekk mislyktes, trykk for å prøve igjen</string>
+    <string name="update_install_failed">Ingen installatør tilgjengelig for denne filen</string>
+</resources>

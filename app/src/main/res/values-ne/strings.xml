@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ब्लुटुथ स्थानान्तरणका केही सीमाहरू हटाउँछ।</string>
+    <string name="status_active">मोड्युल सक्रिय</string>
+    <string name="status_active_desc">LSPosed फ्रेमवर्कसँग जोडिएको छ। परिवर्तनहरू तुरुन्तै लागू हुन्छन्, पुनःसुरु गर्न आवश्यक छैन।</string>
+    <string name="status_inactive">मोड्युल सक्रिय छैन</string>
+    <string name="status_inactive_desc">LSPosed मा मोड्युल र यसको दायरा सक्षम गर्नुहोस्, त्यसपछि यो स्क्रिन फेरि खोल्नुहोस्।</string>
+    <string name="feature_receive_title">ब्लुटुथ प्राप्ति प्रकार सीमाहरू अनलक गर्नुहोस्</string>
+    <string name="feature_receive_desc">स्टक सूची मात्र नभई, कुनै पनि MIME प्रकारको आउने ब्लुटुथ स्थानान्तरण स्वीकार गर्नुहोस्।</string>
+    <string name="feature_send_title">ब्लुटुथ पठाउने सीमाहरू अनलक गर्नुहोस् र सेयर सिटमा ब्लुटुथ देखाउनुहोस्</string>
+    <string name="feature_send_desc">फाइल प्रकार अनुसार फिल्टर गर्ने स्क्रिनहरूबाट पनि कुनै पनि फाइल ब्लुटथ मार्फत पठाउनुहोस्, र सबै फाइल प्रकारका लागि सेयर सिटमा ब्लुटुथ पङ्क्ति थप्नुहोस्। लागू हुन सिस्टम पुनःसुरु गर्नुपर्छ।</string>
+    <string name="feature_discoverable_title">सधैं खोज्न सकिने</string>
+    <string name="feature_discoverable_desc">पेयरिङ पेज नखोली ब्लुटुथ खोज्न सकिने राख्नुहोस्, समय सीमा बिना।</string>
+    <string name="toast_scope_missing">पहिले LSPosed दायरामा %1$s टिक लगाउनुहोस्</string>
+    <string name="toast_not_activated">मोड्युल LSPosed मा सक्षम छैन</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">सेटिङहरू</string>
+    <string name="nav_about">बारेमा</string>
+    <string name="about_version_title">हालको संस्करण</string>
+    <string name="about_project_title">परियोजना पेज</string>
+    <string name="about_open_failed">यो लिंक खोल्न सक्ने कुनै एप छैन</string>
+    <string name="update_latest_title">पछिल्लो संस्करण</string>
+    <string name="update_tap_check">GitHub मा जाँच्न ट्याप गर्नुहोस्</string>
+    <string name="update_checking">जाँच हुँदैछ…</string>
+    <string name="update_available">%1$s, डाउनलोड गर्न ट्याप गर्नुहोस्</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">स्थापना गर्न ट्याप गर्नुहोस्</string>
+    <string name="update_need_permission">स्थापना अनुमति आवश्यक छ, अनुमति दिन ट्याप गर्नुहोस्</string>
+    <string name="update_failed">जाँच असफल, फेरि प्रयास गर्न ट्याप गर्नुहोस्</string>
+    <string name="update_install_failed">यो फाइलका लागि स्थापनाकर्ता छैन</string>
+</resources>

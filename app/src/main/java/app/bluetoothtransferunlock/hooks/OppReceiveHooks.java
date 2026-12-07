@@ -3,7 +3,9 @@ package app.bluetoothtransferunlock.hooks;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 
+import app.bluetoothtransferunlock.core.HookPrefs;
 import app.bluetoothtransferunlock.core.Hooks;
 
 import java.lang.reflect.Method;
@@ -12,6 +14,10 @@ import java.util.List;
 
 /**
  * Feature 1: let inbound OPP accept every file type.
+ *
+ * <p>Switched through {@link HookPrefs#receiveUnlock()}: every hook body checks the
+ * switch on each call, so flipping it in the settings app reaches this process
+ * without a restart. When off, every hook body simply proceeds.</p>
  *
  * <p>AOSP gates reception in {@code BluetoothOppObexServerSession#onPut} with
  * {@code Constants.ACCEPTABLE_SHARE_INBOUND_TYPES}, matched through
@@ -48,15 +54,15 @@ public final class OppReceiveHooks {
     private OppReceiveHooks() {
     }
 
-    public static int install(@NonNull Hooks h, @NonNull ClassLoader loader) {
-        int installed = acceptList(h, loader);
-        installed += serverSession(h, loader);
-        installed += extensionFallback(h, loader);
+    public static int install(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
+        int installed = acceptList(h, prefs, loader);
+        installed += serverSession(h, prefs, loader);
+        installed += extensionFallback(h, prefs, loader);
         return installed;
     }
 
     /** {@code Constants.mimeTypeMatches(mimeType, String[])} and its single-match helper. */
-    private static int acceptList(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int acceptList(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> constants = h.findClass(loader,
                 OPP_PACKAGE + ".Constants",
                 OPP_PACKAGE + ".BluetoothOppConstants",
@@ -67,8 +73,12 @@ public final class OppReceiveHooks {
             return 0;
         }
         int count = h.hookMethods(constants, "receive.acceptList",
-                OppReceiveHooks::isAcceptListTest,
-                chain -> Boolean.TRUE);
+                OppReceiveHooks::isAcceptListTest, chain -> {
+                    if (prefs.receiveUnlock()) {
+                        return Boolean.TRUE; // the accept-list test always passes
+                    }
+                    return chain.proceed();
+                });
         if (count == 0) {
             h.log(Log.WARN, "receive: no MIME match method in " + constants.getName()
                     + " - inbound types stay restricted by this ROM");
@@ -101,7 +111,7 @@ public final class OppReceiveHooks {
     }
 
     /** {@code BluetoothOppObexServerSession#onPut}: opens the relaxed window, nothing else. */
-    private static int serverSession(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int serverSession(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> session = h.findClass(loader,
                 OPP_PACKAGE + ".BluetoothOppObexServerSession",
                 OPP_PACKAGE + ".BluetoothOppServerSession",
@@ -116,6 +126,9 @@ public final class OppReceiveHooks {
                 continue;
             }
             if (h.hook(method, "receive.onPut", chain -> {
+                if (!prefs.receiveUnlock()) {
+                    return chain.proceed();
+                }
                 RELAXED.set(Boolean.TRUE);
                 try {
                     return chain.proceed();
@@ -152,7 +165,7 @@ public final class OppReceiveHooks {
      * accept-list, and rejects when that lookup returns null. Answering with a generic
      * type inside the relaxed window is what makes "unknown extension" files receivable.
      */
-    private static int extensionFallback(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int extensionFallback(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> mimeTypeMap = h.findClass(loader, "android.webkit.MimeTypeMap");
         if (mimeTypeMap == null) {
             h.log(Log.WARN, "receive: android.webkit.MimeTypeMap unavailable, unknown "

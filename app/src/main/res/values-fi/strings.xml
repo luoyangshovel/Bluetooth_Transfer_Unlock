@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Poistaa joitakin Bluetooth-siirron rajoituksia.</string>
+    <string name="status_active">Moduuli käytössä</string>
+    <string name="status_active_desc">Yhdistetty LSPosed-kehykseen. Muutokset tulevat voimaan heti, uudelleenkäynnistystä ei tarvita.</string>
+    <string name="status_inactive">Moduuli ei ole käytössä</string>
+    <string name="status_inactive_desc">Ota moduuli ja sen laajuus käyttöön LSPosedissa ja avaa tämä näyttö uudelleen.</string>
+    <string name="feature_receive_title">Avaa Bluetooth-vastaanoton tyyppirajoitukset</string>
+    <string name="feature_receive_desc">Hyväksy saapuvat Bluetooth-siirrot kaikista MIME-tyypeistä, ei vain oletusluettelosta.</string>
+    <string name="feature_send_title">Avaa Bluetooth-lähetyksen rajoitukset ja näytä Bluetooth jakotaulussa</string>
+    <string name="feature_send_desc">Lähetä mikä tahansa tiedosto Bluetoothilla, myös näytöistä jotka suodattavat tiedostotyypin mukaan, ja lisää Bluetooth-rivi jakotauluun kaikille tiedostotyypeille. Vaatii järjestelmän uudelleenkäynnistyksen.</string>
+    <string name="feature_discoverable_title">Aina löydettävissä</string>
+    <string name="feature_discoverable_desc">Pidä Bluetooth löydettävissä avaamatta paritussivua, ilman aikakatkaisua.</string>
+    <string name="toast_scope_missing">Valitse ensin %1$s LSPosedin laajuudesta</string>
+    <string name="toast_not_activated">Moduuli ei ole käytössä LSPosedissa</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Asetukset</string>
+    <string name="nav_about">Tietoja</string>
+    <string name="about_version_title">Nykyinen versio</string>
+    <string name="about_project_title">Projektisivu</string>
+    <string name="about_open_failed">Mikään sovellus ei voi avata tätä linkkiä</string>
+    <string name="update_latest_title">Uusin versio</string>
+    <string name="update_tap_check">Tarkista GitHubista napauttamalla</string>
+    <string name="update_checking">Tarkistetaan…</string>
+    <string name="update_available">%1$s, napauta ladataksesi</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Napauta asentaaksesi</string>
+    <string name="update_need_permission">Asennuslupa vaaditaan, napauta salliaksesi</string>
+    <string name="update_failed">Tarkistus epäonnistui, napauta yrittääksesi uudelleen</string>
+    <string name="update_install_failed">Tälle tiedostolle ei ole asentajaa</string>
+</resources>

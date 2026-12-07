@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Tar bort vissa Bluetooth-överföringsbegränsningar.</string>
+    <string name="status_active">Modulen är aktiv</string>
+    <string name="status_active_desc">Ansluten till LSPosed-ramverket. Ändringar tillämpas direkt, ingen omstart behövs.</string>
+    <string name="status_inactive">Modulen är inte aktiv</string>
+    <string name="status_inactive_desc">Aktivera modulen och dess omfattning i LSPosed och öppna sedan den här skärmen igen.</string>
+    <string name="feature_receive_title">Lås upp Bluetooth-mottagningsgränser</string>
+    <string name="feature_receive_desc">Ta emot inkommande Bluetooth-överföringar av alla MIME-typer, inte bara standardlistan.</string>
+    <string name="feature_send_title">Lås upp Bluetooth-sändningsgränser och visa Bluetooth i delningsbladet</string>
+    <string name="feature_send_desc">Skicka vilken fil som helst via Bluetooth, även från skärmar som filtrerar efter filtyp, och lägg till en Bluetooth-rad i delningsbladet för alla filtyper. Kräver omstart av systemet.</string>
+    <string name="feature_discoverable_title">Alltid upptäckbar</string>
+    <string name="feature_discoverable_desc">Håll Bluetooth upptäckbar utan att öppna parkopplingssidan, utan timeout.</string>
+    <string name="toast_scope_missing">Bocka för %1$s i LSPosed-omfattningen först</string>
+    <string name="toast_not_activated">Modulen är inte aktiverad i LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Inställningar</string>
+    <string name="nav_about">Om</string>
+    <string name="about_version_title">Nuvarande version</string>
+    <string name="about_project_title">Projektsida</string>
+    <string name="about_open_failed">Ingen app kan öppna den här länken</string>
+    <string name="update_latest_title">Senaste versionen</string>
+    <string name="update_tap_check">Tryck för att kontrollera på GitHub</string>
+    <string name="update_checking">Kontrollerar…</string>
+    <string name="update_available">%1$s, tryck för att hämta</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tryck för att installera</string>
+    <string name="update_need_permission">Installationsbehörighet krävs, tryck för att tillåta</string>
+    <string name="update_failed">Kontrollen misslyckades, tryck för att försöka igen</string>
+    <string name="update_install_failed">Ingen installerare tillgänglig för den här filen</string>
+</resources>

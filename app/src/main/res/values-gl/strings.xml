@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Elimina algunhas restricións de transferencia Bluetooth.</string>
+    <string name="status_active">Módulo activo</string>
+    <string name="status_active_desc">Conectado ao marco LSPosed. Os cambios aplícanse inmediatamente, non hai que reiniciar.</string>
+    <string name="status_inactive">Módulo non activo</string>
+    <string name="status_inactive_desc">Activa o módulo e o seu ámbito en LSPosed e abre de novo esta pantalla.</string>
+    <string name="feature_receive_title">Desbloquea os límites do tipo de recepción Bluetooth</string>
+    <string name="feature_receive_desc">Acepta transferencias Bluetooth entrantes de calquera tipo MIME, non só a lista predeterminada.</string>
+    <string name="feature_send_title">Desbloquea os límites de envío Bluetooth e mostra Bluetooth na folla de compartir</string>
+    <string name="feature_send_desc">Envía calquera ficheiro por Bluetooth, mesmo desde pantallas que filtran por tipo de ficheiro, e engade unha fila de Bluetooth na folla de compartir para todos os tipos. Require reiniciar o sistema.</string>
+    <string name="feature_discoverable_title">Sempre detectable</string>
+    <string name="feature_discoverable_desc">Mantén o Bluetooth detectable sen abrir a páxina de emparellamento, sen límite de tempo.</string>
+    <string name="toast_scope_missing">Marca primeiro %1$s no ámbito de LSPosed</string>
+    <string name="toast_not_activated">O módulo non está activado en LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Axustes</string>
+    <string name="nav_about">Acerca de</string>
+    <string name="about_version_title">Versión actual</string>
+    <string name="about_project_title">Páxina do proxecto</string>
+    <string name="about_open_failed">Ningunha aplicación pode abrir esta ligazón</string>
+    <string name="update_latest_title">Última versión</string>
+    <string name="update_tap_check">Toca para comprobar en GitHub</string>
+    <string name="update_checking">Comprobando…</string>
+    <string name="update_available">%1$s, toca para descargar</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Toca para instalar</string>
+    <string name="update_need_permission">Necesítase permiso de instalación, toca para permitir</string>
+    <string name="update_failed">Fallou a comprobación, toca para reintentar</string>
+    <string name="update_install_failed">Non hai instalador dispoñible para este ficheiro</string>
+</resources>

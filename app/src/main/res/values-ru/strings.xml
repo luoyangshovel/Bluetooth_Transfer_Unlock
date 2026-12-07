@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Снимает часть ограничений передачи по Bluetooth.</string>
+
+    <string name="status_active">Модуль активен</string>
+    <string name="status_active_desc">Подключено к LSPosed. Переключатели действуют сразу, без перезапуска.</string>
+    <string name="status_inactive">Модуль не активен</string>
+    <string name="status_inactive_desc">Включите модуль и его область в LSPosed, затем откройте этот экран снова.</string>
+
+    <string name="feature_receive_title">Принимать файлы любых типов</string>
+    <string name="feature_receive_desc">Принимать входящие передачи Bluetooth любого MIME-типа, а не только из стандартного списка.</string>
+    <string name="feature_send_title">Отправлять файлы любых типов</string>
+    <string name="feature_send_desc">Позволяет отправлять по Bluetooth любые файлы, даже там, где тип файла фильтруется.</string>
+    <string name="feature_discoverable_title">Всегда виден</string>
+    <string name="feature_discoverable_desc">Оставаться видимым без экрана сопряжения и без ограничения по времени.</string>
+
+    <string name="toast_scope_missing">Сначала отметьте «%1$s» в области модуля в LSPosed</string>
+    <string name="toast_not_activated">Модуль не активирован в LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Система (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_about">О программе</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Текущая версия</string>
+    <string name="about_project_title">Страница проекта</string>
+    <string name="about_open_failed">Ни одно приложение не может открыть эту ссылку</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Последняя версия</string>
+    <string name="update_tap_check">Нажмите, чтобы проверить на GitHub</string>
+    <string name="update_checking">Проверка…</string>
+    <string name="update_available">%1$s, нажмите, чтобы скачать</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Нажмите, чтобы установить</string>
+    <string name="update_need_permission">Требуется разрешение на установку, нажмите, чтобы разрешить</string>
+    <string name="update_failed">Не удалось проверить, нажмите, чтобы повторить</string>
+    <string name="update_install_failed">Нет установщика для этого файла</string>
+</resources>

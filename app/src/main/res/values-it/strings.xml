@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Rimuove alcune restrizioni del trasferimento Bluetooth.</string>
+
+    <string name="status_active">Modulo attivo</string>
+    <string name="status_active_desc">Connesso al framework LSPosed. Gli interruttori hanno effetto immediato, senza riavvio.</string>
+    <string name="status_inactive">Modulo non attivo</string>
+    <string name="status_inactive_desc">Attiva il modulo e il suo ambito in LSPosed, poi riapri questa schermata.</string>
+
+    <string name="feature_receive_title">Ricevi qualsiasi tipo di file</string>
+    <string name="feature_receive_desc">Accetta trasferimenti Bluetooth in entrata di qualsiasi tipo MIME, non solo la lista predefinita.</string>
+    <string name="feature_send_title">Invia qualsiasi tipo di file</string>
+    <string name="feature_send_desc">Consente di inviare qualsiasi file via Bluetooth, anche dove il tipo di file viene filtrato.</string>
+    <string name="feature_discoverable_title">Sempre visibile</string>
+    <string name="feature_discoverable_desc">Resta visibile senza aprire la pagina di accoppiamento e senza scadenza.</string>
+
+    <string name="toast_scope_missing">Seleziona prima %1$s nell\'ambito di LSPosed</string>
+    <string name="toast_not_activated">Il modulo non è attivo in LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Sistema (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Impostazioni</string>
+    <string name="nav_about">Info</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Versione attuale</string>
+    <string name="about_project_title">Home del progetto</string>
+    <string name="about_open_failed">Nessuna app può aprire questo link</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Ultima versione</string>
+    <string name="update_tap_check">Tocca per controllare su GitHub</string>
+    <string name="update_checking">Controllo…</string>
+    <string name="update_available">%1$s, tocca per scaricare</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tocca per installare</string>
+    <string name="update_need_permission">Permesso di installazione richiesto, tocca per consentire</string>
+    <string name="update_failed">Controllo non riuscito, tocca per riprovare</string>
+    <string name="update_install_failed">Nessun programma di installazione per questo file</string>
+</resources>

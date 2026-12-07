@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand the downloaded update APK to the system installer. Only our own cache
+     directory is exposed, and only the "update" subfolder the Updater writes to. -->
+<paths>
+    <cache-path
+        name="update"
+        path="update/" />
+</paths>

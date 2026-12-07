@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth тасымалдаудың кейбір шектеулерін алып тастайды.</string>
+    <string name="status_active">Модуль белсенді</string>
+    <string name="status_active_desc">LSPosed құрылымымен байланысқан. Өзгерістер бірден қолданылады, қайта қосу қажет емес.</string>
+    <string name="status_inactive">Модуль белсенді емес</string>
+    <string name="status_inactive_desc">LSPosed ішінде модуль мен оның ауқымын қосыңыз, содан кейін бұл экранды қайда ашыңыз.</string>
+    <string name="feature_receive_title">Bluetooth қабылдау түрі шектеулерін ашу</string>
+    <string name="feature_receive_desc">Тек әдепкі тізім емес, кез келген MIME түріндегі кіріс Bluetooth тасымалдауларын қабылдаңыз.</string>
+    <string name="feature_send_title">Bluetooth жіберу шектеулерін ашу және бөлісу парағында Bluetooth көрсету</string>
+    <string name="feature_send_desc">Файл түрі бойынша сүзгілейтін экрандардан да кез келген файлды Bluetooth арқылы жіберіңіз және барлық файл түрлері үшін бөлісу парағына Bluetooth жолын қосыңыз. Күшіне енуі үшін жүйені қайта қосу қажет.</string>
+    <string name="feature_discoverable_title">Әрқашан табылатын</string>
+    <string name="feature_discoverable_desc">Жұптау бетін ашпай Bluetooth табылатын күйде ұстаңыз, уақыт шектеусіз.</string>
+    <string name="toast_scope_missing">Алдымен LSPosed ауқымында %1$s белгілеңіз</string>
+    <string name="toast_not_activated">Модуль LSPosed ішінде қосылмаған</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Параметрлер</string>
+    <string name="nav_about">Туралы</string>
+    <string name="about_version_title">Ағымдағы нұсқа</string>
+    <string name="about_project_title">Жоба парағы</string>
+    <string name="about_open_failed">Бұл сілтемені аша алатын қолданба жоқ</string>
+    <string name="update_latest_title">Соңғы нұсқа</string>
+    <string name="update_tap_check">GitHub-та тексеру үшін түртіңіз</string>
+    <string name="update_checking">Тексеріліп жатыр…</string>
+    <string name="update_available">%1$s, жүктеп алу үшін түртіңіз</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Орнату үшін түртіңіз</string>
+    <string name="update_need_permission">Орнату рұқсаты қажет, рұқсат беру үшін түртіңіз</string>
+    <string name="update_failed">Тексеру сәтсіз, қайта тексеру үшін түртіңіз</string>
+    <string name="update_install_failed">Бұл файл үшін орнатушы жоқ</string>
+</resources>

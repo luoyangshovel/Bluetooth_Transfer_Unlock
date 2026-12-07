@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">מסיר חלק מהגבלות העברת הבלוטות\'.</string>
+    <string name="status_active">המודול פעיל</string>
+    <string name="status_active_desc">מחובר למסגרת LSPosed. השינויים חלים מיד, אין צורך בהפעלה מחדש.</string>
+    <string name="status_inactive">המודול אינו פעיל</string>
+    <string name="status_inactive_desc">הפעילו את המודול ואת היקפו ב-LSPosed, ואז פתחו מסך זה מחדש.</string>
+    <string name="feature_receive_title">פתחו מגבלות סוגי קבלה בבלוטות\'</string>
+    <string name="feature_receive_desc">קבלו העברות בלוטות\' נכנסות מכל סוג MIME, לא רק מהרשימה המובנית.</string>
+    <string name="feature_send_title">פתחו מגבלות שליחה בבלוטות\' והציגו בלוטות\' בגיליון השיתוף</string>
+    <string name="feature_send_desc">שלחו כל קובץ בבלוטות\', אפילו ממסכים שמסננים לפי סוג קובץ, והוסיפו שורת בלוטות\' בגיליון השיתוף לכל סוגי הקבצים. נדרשת הפעלת המערכת מחדש.</string>
+    <string name="feature_discoverable_title">ניתן לגילוי תמיד</string>
+    <string name="feature_discoverable_desc">שמרו על בלוטות\' ניתן לגילוי בלי לפתוח את דף ההתאמה, בלי פסק זמן.</string>
+    <string name="toast_scope_missing">סמנו קודם את %1$s בהיקף LSPosed</string>
+    <string name="toast_not_activated">המודול אינו מופעל ב-LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">הגדרות</string>
+    <string name="nav_about">אודות</string>
+    <string name="about_version_title">גרסה נוכחית</string>
+    <string name="about_project_title">דף הפרויקט</string>
+    <string name="about_open_failed">אין אפליקציה שיכולה לפתוח קישור זה</string>
+    <string name="update_latest_title">הגרסה החדשה ביותר</string>
+    <string name="update_tap_check">הקישו לבדיקה ב-GitHub</string>
+    <string name="update_checking">בודק…</string>
+    <string name="update_available">%1$s, הקישו להורדה</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">הקישו להתקנה</string>
+    <string name="update_need_permission">נדרשת הרשאת התקנה, הקישו לאפשר</string>
+    <string name="update_failed">הבדיקה נכשלה, הקישו לנסות שוב</string>
+    <string name="update_install_failed">אין מתקין זמין לקובץ זה</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bazı Bluetooth aktarım kısıtlamalarını kaldırır.</string>
+
+    <string name="status_active">Modül etkin</string>
+    <string name="status_active_desc">LSPosed çerçevesine bağlı. Anahtarlar anında etkili olur, yeniden başlatma gerekmez.</string>
+    <string name="status_inactive">Modül etkin değil</string>
+    <string name="status_inactive_desc">Modülü ve kapsamını LSPosed içinde etkinleştirin, sonra bu ekranı yeniden açın.</string>
+
+    <string name="feature_receive_title">Her dosya türünü al</string>
+    <string name="feature_receive_desc">Yalnızca varsayılan listeyle sınırlı kalmadan her MIME türündeki gelen Bluetooth aktarımlarını kabul eder.</string>
+    <string name="feature_send_title">Her dosya türünü gönder</string>
+    <string name="feature_send_desc">Dosya türüne göre filtre yapan ekranlarda bile her dosyayı Bluetooth ile gönderir.</string>
+    <string name="feature_discoverable_title">Her zaman görünür</string>
+    <string name="feature_discoverable_desc">Eşleştirme ekranını açmadan görünür kalır, zaman aşımı olmadan.</string>
+
+    <string name="toast_scope_missing">Önce LSPosed kapsamında %1$s işaretleyin</string>
+    <string name="toast_not_activated">Modül LSPosed içinde etkin değil</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Sistem (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Ayarlar</string>
+    <string name="nav_about">Hakkında</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Geçerli sürüm</string>
+    <string name="about_project_title">Proje sayfası</string>
+    <string name="about_open_failed">Bu bağlantıyı açabilecek uygulama yok</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">En son sürüm</string>
+    <string name="update_tap_check">GitHub\'da kontrol etmek için dokunun</string>
+    <string name="update_checking">Kontrol ediliyor…</string>
+    <string name="update_available">%1$s, indirmek için dokunun</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Yüklemek için dokunun</string>
+    <string name="update_need_permission">Yükleme izni gerekli, izin vermek için dokunun</string>
+    <string name="update_failed">Kontrol başarısız, tekrar denemek için dokunun</string>
+    <string name="update_install_failed">Bu dosya için kullanılabilir yükleyici yok</string>
+</resources>

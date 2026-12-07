@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth転送の一部の制限を解除します。</string>
+
+    <string name="status_active">モジュールは有効</string>
+    <string name="status_active_desc">LSPosed フレームワークに接続済み。再起動なしで切り替えがすぐ反映されます。</string>
+    <string name="status_inactive">モジュールが無効</string>
+    <string name="status_inactive_desc">LSPosed でモジュールとスコープを有効にしてから、この画面を開き直してください。</string>
+
+    <string name="feature_receive_title">あらゆる種類のファイルを受信</string>
+    <string name="feature_receive_desc">標準の許可リストに限らず、あらゆる MIME タイプの Bluetooth 送信を受け入れます。</string>
+    <string name="feature_send_title">あらゆる種類のファイルを送信</string>
+    <string name="feature_send_desc">ファイル形式で絞り込む画面からでも、あらゆるファイルを Bluetooth で送れるようにします。</string>
+    <string name="feature_discoverable_title">常に検出可能</string>
+    <string name="feature_discoverable_desc">ペアリング画面を開かなくても検出可能な状態を維持し、タイムアウトもありません。</string>
+
+    <string name="toast_scope_missing">先に LSPosed のスコープで「%1$s」にチェックを入れてください</string>
+    <string name="toast_not_activated">モジュールが LSPosed で有効になっていません</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">システム (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">設定</string>
+    <string name="nav_about">情報</string>
+
+    <!-- About page -->
+    <string name="about_version_title">現在のバージョン</string>
+    <string name="about_project_title">プロジェクトページ</string>
+    <string name="about_open_failed">このリンクを開けるアプリがありません</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">最新バージョン</string>
+    <string name="update_tap_check">タップして GitHub で確認</string>
+    <string name="update_checking">確認中…</string>
+    <string name="update_available">%1$s、タップしてダウンロード</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">タップしてインストール</string>
+    <string name="update_need_permission">インストール権限が必要です。タップして許可</string>
+    <string name="update_failed">確認に失敗しました。タップして再試行</string>
+    <string name="update_install_failed">このファイル用のインストーラーがありません</string>
+</resources>

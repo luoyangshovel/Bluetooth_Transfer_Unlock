@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Elimina algunes restriccions de transferència Bluetooth.</string>
+    <string name="status_active">Mòdul actiu</string>
+    <string name="status_active_desc">Connectat al marc LSPosed. Els canvis s\'apliquen immediatament, sense reiniciar.</string>
+    <string name="status_inactive">Mòdul no actiu</string>
+    <string name="status_inactive_desc">Activeu el mòdul i el seu àmbit a LSPosed i torneu a obrir aquesta pantalla.</string>
+    <string name="feature_receive_title">Desbloquegeu els límits de tipus de recepció Bluetooth</string>
+    <string name="feature_receive_desc">Accepteu transferències Bluetooth entrants de qualsevol tipus MIME, no només la llista predeterminada.</string>
+    <string name="feature_send_title">Desbloquegeu els límits d\'enviament Bluetooth i mostreu Bluetooth al full de compartició</string>
+    <string name="feature_send_desc">Envieu qualsevol fitxer per Bluetooth, fins i tot des de pantalles que filtren per tipus de fitxer, i afegiu una fila Bluetooth al full de compartició per a tots els tipus. Cal reiniciar el sistema.</string>
+    <string name="feature_discoverable_title">Sempre detectable</string>
+    <string name="feature_discoverable_desc">Manteniu el Bluetooth detectable sense obrir la pàgina d\'aparellament, sense temps límit.</string>
+    <string name="toast_scope_missing">Marqueu primer %1$s a l\'àmbit de LSPosed</string>
+    <string name="toast_not_activated">El mòdul no està activat a LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Configuració</string>
+    <string name="nav_about">Quant a</string>
+    <string name="about_version_title">Versió actual</string>
+    <string name="about_project_title">Pàgina del projecte</string>
+    <string name="about_open_failed">Cap aplicació pot obrir aquest enllaç</string>
+    <string name="update_latest_title">Última versió</string>
+    <string name="update_tap_check">Toqueu per comprovar a GitHub</string>
+    <string name="update_checking">S\'està comprovant…</string>
+    <string name="update_available">%1$s, toqueu per baixar</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Toqueu per instal·lar</string>
+    <string name="update_need_permission">Cal permís d\'instal·lació, toqueu per permetre\'l</string>
+    <string name="update_failed">La comprovació ha fallat, toqueu per reintentar</string>
+    <string name="update_install_failed">No hi ha instal·lador disponible per a aquest fitxer</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Gỡ bỏ một số hạn chế truyền Bluetooth.</string>
+
+    <string name="status_active">Đã kích hoạt mô-đun</string>
+    <string name="status_active_desc">Đã kết nối với khung LSPosed. Bật/tắt có hiệu lực ngay, không cần khởi động lại.</string>
+    <string name="status_inactive">Mô-đun chưa kích hoạt</string>
+    <string name="status_inactive_desc">Hãy bật mô-đun và phạm vi của nó trong LSPosed rồi mở lại màn hình này.</string>
+
+    <string name="feature_receive_title">Nhận mọi loại tệp</string>
+    <string name="feature_receive_desc">Chấp nhận truyền Bluetooth đến ở mọi kiểu MIME, không chỉ danh sách mặc định.</string>
+    <string name="feature_send_title">Gửi mọi loại tệp</string>
+    <string name="feature_send_desc">Gửi bất kỳ tệp nào qua Bluetooth, kể cả ở màn hình có lọc theo loại.</string>
+    <string name="feature_discoverable_title">Luôn được khám phá</string>
+    <string name="feature_discoverable_desc">Luôn được khám phá mà không cần mở màn hình ghép nối và không giới hạn thời gian.</string>
+
+    <string name="toast_scope_missing">Hãy chọn %1$s trong phạm vi của LSPosed trước</string>
+    <string name="toast_not_activated">Mô-đun chưa được kích hoạt trong LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Hệ thống (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Cài đặt</string>
+    <string name="nav_about">Giới thiệu</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Phiên bản hiện tại</string>
+    <string name="about_project_title">Trang dự án</string>
+    <string name="about_open_failed">Không có ứng dụng nào mở được liên kết này</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Phiên bản mới nhất</string>
+    <string name="update_tap_check">Nhấn để kiểm tra trên GitHub</string>
+    <string name="update_checking">Đang kiểm tra…</string>
+    <string name="update_available">%1$s, nhấn để tải xuống</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Nhấn để cài đặt</string>
+    <string name="update_need_permission">Cần quyền cài đặt, nhấn để cho phép</string>
+    <string name="update_failed">Kiểm tra thất bại, nhấn để thử lại</string>
+    <string name="update_install_failed">Không có trình cài đặt cho tệp này</string>
+</resources>

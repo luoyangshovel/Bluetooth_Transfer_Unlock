@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">බ්ලූටූත් හුවමාරයේ සමහර සීමා ඉවත් කරයි.</string>
+    <string name="status_active">මොඩියුලය සක්‍රීයයි</string>
+    <string name="status_active_desc">LSPosed රාමුවට සම්බන්ධිතයි. වෙනස්කම් ක්ෂණිකව යෙදේ, නැවත ආරම්භ කිරීම අවශ්‍ය නැත.</string>
+    <string name="status_inactive">මොඩියුලය සක්‍රීය නැත</string>
+    <string name="status_inactive_desc">LSPosed හි මොඩියුලය සහ එහි විෂය පථය සක්‍රීය කර, මෙම තිරය නැවත විවෘත කරන්න.</string>
+    <string name="feature_receive_title">බ්ලූටූත් ලබාගැනීමේ වර්ග සීමා අගුලු හරින්න</string>
+    <string name="feature_receive_desc">පෙරනිමි ලැයිස්තුව පමණක් නොව, ඕනෑම MIME වර්ගයේ එන බ්ලූටූත් හුවමාරු පිළිගන්න.</string>
+    <string name="feature_send_title">බ්ලූටූත් යැවීමේ සීමා අගුලු හරින්න සහ හුවමාරු පතෙහි බ්ලූටූත් පෙන්වන්න</string>
+    <string name="feature_send_desc">ගොනු වර්ගය අනුව පෙරෙන තිර වලින්වත් ඕනෑම ගොනුවක් බ්ලූටූත් මගින් යවන්න, සහ සියලුම ගොනු වර්ග සඳහා හුවමාරු පතෙහි බ්ලූටූත් පේළියක් එක් කරන්න. බලපැවැත්වීමට පද්ධතිය නැවත ආරම්භ කිරීම අවශ්‍යයි.</string>
+    <string name="feature_discoverable_title">සැමවිටම සොයාගත හැකි</string>
+    <string name="feature_discoverable_desc">ජෝඩි කිරීමේ පිටුව විවෘත නොකර බ්ලූටූත් සොයාගත හැකිව තබන්න, කාල සීමාවක් නැතිව.</string>
+    <string name="toast_scope_missing">පළමුව LSPosed විෂය පථයෙන් %1$s සලකුණු කරන්න</string>
+    <string name="toast_not_activated">මොඩියුලය LSPosed හි සක්‍රීය කර නැත</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">සැකසුම්</string>
+    <string name="nav_about">පිළිබඳ</string>
+    <string name="about_version_title">වත්මන් අනුවාදය</string>
+    <string name="about_project_title">ව්‍යාපෘති පිටුව</string>
+    <string name="about_open_failed">මෙම සබැඳිය විවෘත කළ හැකි යෙදුමක් නැත</string>
+    <string name="update_latest_title">නවතම අනුවාදය</string>
+    <string name="update_tap_check">GitHub හි පරීක්ෂා කිරීමට තට්ටු කරන්න</string>
+    <string name="update_checking">පරීක්ෂා කරමින්…</string>
+    <string name="update_available">%1$s, බාගැනීමට තට්ටු කරන්න</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ස්ථාපනයට තට්ටු කරන්න</string>
+    <string name="update_need_permission">ස්ථාපන අවසරය අවශ්‍යයි, අවසර දීමට තට්ටු කරන්න</string>
+    <string name="update_failed">පරීක්ෂාව අසාර්ථකයි, නැවත උත්සාහ කිරීමට තට්ටු කරන්න</string>
+    <string name="update_install_failed">මෙම ගොනුව සඳහා ස්ථාපකයක් නැත</string>
+</resources>

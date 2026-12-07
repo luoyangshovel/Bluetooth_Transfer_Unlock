@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth-ийн зарим шилжүүлэгтийн хязгаарлалтыг арилгана.</string>
+    <string name="status_active">Модуль идэвхтэй</string>
+    <string name="status_active_desc">LSPosed фреймворктой холбогдсон. Өөрчлөлтүүд шууд хэрэгждэг, дахин асаах шаардлагагүй.</string>
+    <string name="status_inactive">Модуль идэвхгүй</string>
+    <string name="status_inactive_desc">LSPosed дотор модуль болон түүний хамрах хүрээг идэвхжүүлээд дараа нь энэ дэлгэцийг дахин нээнэ үү.</string>
+    <string name="feature_receive_title">Bluetooth хүлээн авах төрлийн хязгаарлалтыг нээх</string>
+    <string name="feature_receive_desc">Зөвхөн үндсэн жагсаалт бус, ямар ч MIME төрлийн ирж буй Bluetooth дамжуулалтыг хүлээн авах.</string>
+    <string name="feature_send_title">Bluetooth илгээх хязгаарлалтыг нээж хуваалцах хуудсанд Bluetooth харуулах</string>
+    <string name="feature_send_desc">Файлын төрлөөр шүүдэг дэлгэцээс ч гэсэн аливаа файлыг Bluetooth-ээр илгээх, мөн бүх файлын төрөлд хуваалцах хуудсанд Bluetooth мөр нэмэх. Хэрэгжихэд системийг дахин асаах шаардлагатай.</string>
+    <string name="feature_discoverable_title">Үргэлж илэрч баригдахуйц</string>
+    <string name="feature_discoverable_desc">Хослуулах хуудас нээхгүйгээр Bluetooth-г илэрч баригдахуйц байлгах, хугацааны хязгааргүй.</string>
+    <string name="toast_scope_missing">Эхлээд LSPosed хамрах хүрээнд %1$s-г тэмдэглэнэ үү</string>
+    <string name="toast_not_activated">Модуль LSPosed дотор идэвхжээгүй байна</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Тохиргоо</string>
+    <string name="nav_about">Тухай</string>
+    <string name="about_version_title">Одоогийн хувилбар</string>
+    <string name="about_project_title">Төслийн хуудас</string>
+    <string name="about_open_failed">Энэ холбоосыг нээх боломжтой апп байхгүй</string>
+    <string name="update_latest_title">Хамгийн шинэ хувилбар</string>
+    <string name="update_tap_check">GitHub дээр шалгахын тулд товшино уу</string>
+    <string name="update_checking">Шалгаж байна…</string>
+    <string name="update_available">%1$s, татаж авахын тулд товшино уу</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Суулгахын тулд товшино уу</string>
+    <string name="update_need_permission">Суулгах зөвшөөрөл хэрэгтэй, зөвшөөрөхийн тулд товшино уу</string>
+    <string name="update_failed">Шалгалт амжилтгүй, дахин оролдохын тулд товшино уу</string>
+    <string name="update_install_failed">Энэ файлд зориулсан суулгагч байхгүй</string>
+</resources>

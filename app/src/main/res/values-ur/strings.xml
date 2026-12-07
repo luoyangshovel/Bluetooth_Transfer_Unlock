@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">بلیوٹوتھ ٹرانسفر کی کچھ پابندیاں ہٹاتا ہے۔</string>
+    <string name="status_active">ماڈیول فعال</string>
+    <string name="status_active_desc">LSPosed فریم ورک سے منسلک ہے۔ تبدیلیاں فوراً لاگو ہوتی ہیں، دوبارہ شروع کرنے کی ضرورت نہیں۔</string>
+    <string name="status_inactive">ماڈیول غیر فعال</string>
+    <string name="status_inactive_desc">LSPosed میں ماڈیول اور اس کا اسکوپ فعال کریں، پھر یہ اسکرین دوبارہ کھولیں۔</string>
+    <string name="feature_receive_title">بلوٹوتھ وصولی قسم کی حدود کھولیں</string>
+    <string name="feature_receive_desc">صرف اسٹاک فہرست نہیں، بلکہ کسی بھی MIME قسم کی آنے والی بلوٹوتھ ٹرانسفر قبول کریں۔</string>
+    <string name="feature_send_title">بلوٹوتھ بھیجنے کی حدود کھولیں اور شیئر شیٹ میں بلوٹوتھ دکھائیں</string>
+    <string name="feature_send_desc">فائل قسم کے مطابق فلٹر کرنے والی اسکرینوں سے بھی کوئی بھی فائل بلوٹوتھ کے ذریعے بھیجیں، اور شیئر شیٹ میں ہر فائل قسم کے لیے بلوٹوتھ قطار شامل کریں۔ لاگو ہونے کے لیے سسٹم دوبارہ شروع کرنا ضروری ہے۔</string>
+    <string name="feature_discoverable_title">ہمیشہ تلاش کے قابل</string>
+    <string name="feature_discoverable_desc">جوڑنے والا صفحہ کھولے بغیر بلوٹوتھ تلاش کے قابل رکھیں، کوئی ٹائم آؤٹ نہیں۔</string>
+    <string name="toast_scope_missing">پہلے LSPosed اسکوپ میں %1$s منتخب کریں</string>
+    <string name="toast_not_activated">ماڈیول LSPosed میں فعال نہیں ہے</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ترتیبات</string>
+    <string name="nav_about">تعارف</string>
+    <string name="about_version_title">موجودہ ورژن</string>
+    <string name="about_project_title">پروجیکٹ صفحہ</string>
+    <string name="about_open_failed">اس لنک کو کھولنے والی کوئی ایپ نہیں ہے</string>
+    <string name="update_latest_title">تازہ ترین ورژن</string>
+    <string name="update_tap_check">GitHub پر چیک کرنے کے لیے ٹیپ کریں</string>
+    <string name="update_checking">چیک ہو رہا ہے…</string>
+    <string name="update_available">%1$s، ڈاؤن لوڈ کرنے کے لیے ٹیپ کریں</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">انسٹال کرنے کے لیے ٹیپ کریں</string>
+    <string name="update_need_permission">انسٹال کی اجازت درکار ہے، اجازت دینے کے لیے ٹیپ کریں</string>
+    <string name="update_failed">چیک ناکام، دوبارہ کوشش کے لیے ٹیپ کریں</string>
+    <string name="update_install_failed">اس فائل کے لیے کوئی انسٹالر دستیاب نہیں</string>
+</resources>

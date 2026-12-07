@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Eemaldab mõned Bluetoothi ülekandepiirangud.</string>
+    <string name="status_active">Moodul on aktiivne</string>
+    <string name="status_active_desc">Ühendatud LSPosed raamistikuga. Muudatused jõustuvad kohe, taaskäivitust pole vaja.</string>
+    <string name="status_inactive">Moodul ei ole aktiivne</string>
+    <string name="status_inactive_desc">Lülita moodul ja selle ulatus LSPosedis sisse ning ava see ekraan uuesti.</string>
+    <string name="feature_receive_title">Ava Bluetoothi vastuvõtu tüübi piirangud</string>
+    <string name="feature_receive_desc">Võta vastu sissetulevaid Bluetoothiedastusi mis tahes MIME-tüübiga, mitte ainult vaikeloendis.</string>
+    <string name="feature_send_title">Ava Bluetoothi saatmise piirangud ja näita Bluetoothi jagamisvoos</string>
+    <string name="feature_send_desc">Saada mis tahes fail Bluetoothi kaudu, isegi ekraanidelt, mis filtreerivad failitüübi järgi, ja lisa Bluetoothi rida jagamisvoogu kõigile failitüüpidele. Jõustumiseks on vajalik süsteemi taaskäivitus.</string>
+    <string name="feature_discoverable_title">Alati avastatav</string>
+    <string name="feature_discoverable_desc">Hoia Bluetooth avastatavana ilma sidumislehte avamata, ilma ajapiiranguta.</string>
+    <string name="toast_scope_missing">Märgi esmalt %1$s LSPosedi ulatuses</string>
+    <string name="toast_not_activated">Moodul pole LSPosedis lubatud</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Seaded</string>
+    <string name="nav_about">Teave</string>
+    <string name="about_version_title">Praegune versioon</string>
+    <string name="about_project_title">Projekti leht</string>
+    <string name="about_open_failed">Ükski rakendus ei saa seda linki avada</string>
+    <string name="update_latest_title">Uusim versioon</string>
+    <string name="update_tap_check">GitHubis kontrollimiseks puuduta</string>
+    <string name="update_checking">Kontrollib…</string>
+    <string name="update_available">%1$s, allalaadimiseks puuduta</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Paigaldamiseks puuduta</string>
+    <string name="update_need_permission">Vajalik on paigaldusluba, lubamiseks puuduta</string>
+    <string name="update_failed">Kontroll ebaõnnestus, uuesti proovimiseks puuduta</string>
+    <string name="update_install_failed">Selle faili jaoks pole paigaldajat</string>
+</resources>

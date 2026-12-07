@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Membuang beberapa sekatan pemindahan Bluetooth.</string>
+    <string name="status_active">Modul aktif</string>
+    <string name="status_active_desc">Disambungkan ke rangka kerja LSPosed. Togol tererta serta-merta, tiada permulaan semula diperlukan.</string>
+    <string name="status_inactive">Modul tidak aktif</string>
+    <string name="status_inactive_desc">Aktifkan modul dan skopnya dalam LSPosed, kemudian buka semula skrin ini.</string>
+    <string name="feature_receive_title">Buka had jenis penerimaan Bluetooth</string>
+    <string name="feature_receive_desc">Terima pemindahan Bluetooth masuk bagi sebarang jenis MIME, bukan hanya senarai stok.</string>
+    <string name="feature_send_title">Buka had penghantaran Bluetooth dan tunjuk Bluetooth dalam helaian kongsi</string>
+    <string name="feature_send_desc">Hantar sebarang fail melalui Bluetooth, walaupun dari skrin yang menapis mengikut jenis fail, dan tambah baris Bluetooth dalam helaian kongsi untuk semua jenis fail. Perlu memulakan semula sistem untuk berkuat kuasa.</string>
+    <string name="feature_discoverable_title">Sentiasa boleh dikesan</string>
+    <string name="feature_discoverable_desc">Kekalkan Bluetooth boleh dikesan tanpa membuka halaman pemasangan, tanpa had masa.</string>
+    <string name="toast_scope_missing">Tandakan %1$s dalam skop LSPosed dahulu</string>
+    <string name="toast_not_activated">Modul tidak aktif dalam LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Tetapan</string>
+    <string name="nav_about">Perihal</string>
+    <string name="about_version_title">Versi semasa</string>
+    <string name="about_project_title">Halaman projek</string>
+    <string name="about_open_failed">Tiada aplikasi boleh membuka pautan ini</string>
+    <string name="update_latest_title">Versi terkini</string>
+    <string name="update_tap_check">Ketik untuk semak di GitHub</string>
+    <string name="update_checking">Menyemak…</string>
+    <string name="update_available">%1$s, ketik untuk memuat turun</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Ketik untuk pasang</string>
+    <string name="update_need_permission">Kebenaran pemasangan diperlukan, ketik untuk benarkan</string>
+    <string name="update_failed">Semakan gagal, ketik untuk cuba lagi</string>
+    <string name="update_install_failed">Tiada pemasang tersedia untuk fail ini</string>
+</resources>

@@ -11,6 +11,7 @@ import android.webkit.MimeTypeMap;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
+import app.bluetoothtransferunlock.core.HookPrefs;
 import app.bluetoothtransferunlock.core.Hooks;
 
 import java.lang.reflect.Executable;
@@ -21,6 +22,9 @@ import io.github.libxposed.api.XposedInterface;
 
 /**
  * Feature 2: let outbound OPP share every file type.
+ *
+ * <p>Switched through {@link HookPrefs#sendUnlock()}: every hook body checks the
+ * switch on each call and proceeds untouched when it is off.</p>
  *
  * <p>Two things stop a send, and only the first is hookable:</p>
  *
@@ -45,14 +49,14 @@ public final class OppSendHooks {
     private OppSendHooks() {
     }
 
-    public static int install(@NonNull Hooks h, @NonNull ClassLoader loader) {
-        int installed = launcherActivity(h, loader);
-        installed += sendFileInfo(h, loader);
-        installed += manager(h, loader);
+    public static int install(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
+        int installed = launcherActivity(h, prefs, loader);
+        installed += sendFileInfo(h, prefs, loader);
+        installed += manager(h, prefs, loader);
         return installed;
     }
 
-    private static int launcherActivity(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int launcherActivity(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> activity = h.findClass(loader,
                 OppReceiveHooks.OPP_PACKAGE + ".BluetoothOppLauncherActivity",
                 OppReceiveHooks.OPP_PACKAGE + ".BluetoothOppShareActivity");
@@ -66,7 +70,7 @@ public final class OppSendHooks {
                     && method.getParameterCount() == 1;
         }, chain -> {
             Object self = chain.getThisObject();
-            if (self instanceof Activity) {
+            if (self instanceof Activity && prefs.sendUnlock()) {
                 normalize(h, (Activity) self);
             }
             return chain.proceed();
@@ -197,7 +201,7 @@ public final class OppSendHooks {
      * for a {@code file://} share the {@code type} argument becomes the OBEX TYPE header
      * verbatim, so a null there has to be filled in.
      */
-    private static int sendFileInfo(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int sendFileInfo(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> info = h.findClass(loader,
                 OppReceiveHooks.OPP_PACKAGE + ".BluetoothOppSendFileInfo");
         if (info == null) {
@@ -212,6 +216,9 @@ public final class OppSendHooks {
             }
             return false;
         }, chain -> {
+            if (!prefs.sendUnlock()) {
+                return chain.proceed();
+            }
             Object[] args = chain.getArgs().toArray();
             Class<?>[] paramTypes = parameterTypes(chain);
             Context context = null;
@@ -239,7 +246,7 @@ public final class OppSendHooks {
     }
 
     /** Last net: {@code BluetoothOppManager.saveSendingFileInfo(String mimeType, ...)} with a null type. */
-    private static int manager(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    private static int manager(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
         Class<?> manager = h.findClass(loader,
                 OppReceiveHooks.OPP_PACKAGE + ".BluetoothOppManager");
         if (manager == null) {
@@ -257,6 +264,9 @@ public final class OppSendHooks {
             }
             return false;
         }, chain -> {
+            if (!prefs.sendUnlock()) {
+                return chain.proceed();
+            }
             Object[] args = chain.getArgs().toArray();
             int index = missingStringArg(args, parameterTypes(chain));
             if (index < 0) {

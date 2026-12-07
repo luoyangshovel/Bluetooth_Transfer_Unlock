@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">解除蓝牙传输的部分限制。</string>
+
+    <string name="status_active">模块已激活</string>
+    <string name="status_active_desc">已连接 LSPosed 框架，开关即时生效，无需重启。</string>
+    <string name="status_inactive">模块未激活</string>
+    <string name="status_inactive_desc">请先在 LSPosed 中启用模块并勾选作用域，然后重新打开本界面。</string>
+
+    <string name="feature_receive_title">解除蓝牙接收类型限制</string>
+    <string name="feature_receive_desc">接受任意 MIME 类型的蓝牙传入传输，不再局限于系统默认列表。</string>
+    <string name="feature_send_title">解除蓝牙发送类型限制并在分享面板显示蓝牙</string>
+    <string name="feature_send_desc">让所有发送界面都能为任何文件提供蓝牙选项，并在分享面板中为所有文件类型提供蓝牙选项。需要重启系统后生效。</string>
+    <string name="feature_discoverable_title">始终可被发现</string>
+    <string name="feature_discoverable_desc">无需打开配对页面即可持续保持可被发现，且没有超时。</string>
+
+    <string name="toast_scope_missing">请先在 LSPosed 作用域中勾选%1$s</string>
+    <string name="toast_not_activated">模块尚未在 LSPosed 中启用</string>
+    <string name="scope_name_bluetooth">蓝牙 (com.android.bluetooth)</string>
+    <string name="scope_name_system">系统 (system / android)</string>
+
+    <string name="nav_settings">设置</string>
+    <string name="nav_about">关于</string>
+
+    <string name="about_version_title">当前版本</string>
+    <string name="about_project_title">项目地址</string>
+    <string name="about_open_failed">没有可以打开该链接的应用</string>
+
+    <string name="update_latest_title">最新版本</string>
+    <string name="update_tap_check">点击检测</string>
+    <string name="update_checking">正在检测…</string>
+    <string name="update_available">%1$s，点击下载</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">点击安装</string>
+    <string name="update_need_permission">需要安装权限，点击去允许</string>
+    <string name="update_failed">检测失败，点击重新检测</string>
+    <string name="update_install_failed">没有可用的安装程序</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth လွှဲပြောင်းမှု ကန့်သတ်ချက်အချို့ကို ဖယ်ရှားပေးသည်။</string>
+    <string name="status_active">မော်ဂျူး လုပ်ဆောင်နေသည်</string>
+    <string name="status_active_desc">LSPosed framework နှင့် ချိတ်ဆက်ထားသည်။ ပြောင်းလဲမှုများ ချက်ချင်း အကျိုးသက်ရောက်သည်၊ ပြန်စတင်ရန် မလိုအပ်ပါ။</string>
+    <string name="status_inactive">မော်ဂျူး မလုပ်ဆောင်ပါ</string>
+    <string name="status_inactive_desc">LSPosed တွင် မော်ဂျူးနှင့် ၎င်း၏ အပိုင်းအခြားကို ဖွင့်ပါ၊ ထို့နောက် ဤမျက်နှာပြင်ကို ပြန်ဖွင့်ပါ။</string>
+    <string name="feature_receive_title">ဘလူးတုသ် လက်ခံမှု အမျိုးအစား ကန့်သတ်ချက်များကို ဖွင့်ပါ</string>
+    <string name="feature_receive_desc">မူလစာရင်းသာမကဘဲ MIME အမျိုးအစား မည်သည့်အမျိုးအစားဖြင့်မဆို ဝင်ရောက်လာသော ဘလူးတုသ် လွှဲပြောင်းမှုများကို လက်ခံပါ။</string>
+    <string name="feature_send_title">ဘလူးတုသ် ပို့ဆောင်မှု ကန့်သတ်ချက်များကို ဖွင့်ပြီး မျှဝေမှုစာရွက်တွင် ဘလူးတုသ်ကို ပြပါ</string>
+    <string name="feature_send_desc">ဖိုင်အမျိုးအစားအလိုက် စစ်ထုတ်သည့် မျက်နှာပြင်များမှပင် မည်သည့်ဖိုင်ကိုမဆို ဘလူးတုသ်ဖြင့် ပို့ဆောင်ပါ၊ ဖိုင်အားလုံးအတွက် မျှဝေမှုစာရွက်တွင် ဘလူးတုသ် အတန်းတစ်ခု ထည့်ပါ။ အကျိုးသက်ရောက်ရန် စနစ်ကို ပြန်စတင်ရန် လိုအပ်သည်။</string>
+    <string name="feature_discoverable_title">အမြဲရှာတွေ့နိုင်သည်</string>
+    <string name="feature_discoverable_desc">တွဲချိတ်မှုစာမျက်နှာကို မဖွင့်ဘဲ ဘလူးတုသ်ကို ရှာတွေ့နိုင်သည့်အခြေအနေတွင် ထားပါ၊ အချိန်ကန့်သတ်ချက် မရှိပါ။</string>
+    <string name="toast_scope_missing">ပထမဦးစွာ LSPosed အပိုင်းအခြားတွင် %1$s ကို ရွေးချယ်ပါ</string>
+    <string name="toast_not_activated">မော်ဂျူးကို LSPosed တွင် ဖွင့်ထားစဉ် မဟုတ်ပါ</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ဆက်တင်များ</string>
+    <string name="nav_about">အကြောင်းအရာ</string>
+    <string name="about_version_title">လက်ရှိ ဗားရှင်း</string>
+    <string name="about_project_title">ပရောဂျက် စာမျက်နှာ</string>
+    <string name="about_open_failed">ဤလင့်ခ်ကို ဖွင့်နိုင်သည့် အက်ပ် မရှိပါ</string>
+    <string name="update_latest_title">နောက်ဆုံး ဗားရှင်း</string>
+    <string name="update_tap_check">GitHub တွင် စစ်ဆေးရန် တို့ပါ</string>
+    <string name="update_checking">စစ်ဆေးနေသည်…</string>
+    <string name="update_available">%1$s၊ ဒေါင်းလုဒ်လုပ်ရန် တို့ပါ</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ထည့်သွင်းရန် တို့ပါ</string>
+    <string name="update_need_permission">ထည့်သွင်းခွင့် လိုအပ်သည်၊ ခွင့်ပြုရန် တို့ပါ</string>
+    <string name="update_failed">စစ်ဆေးမှု မအောင်မြင်ပါ၊ ပြန်စမ်းကြည့်ရန် တို့ပါ</string>
+    <string name="update_install_failed">ဤဖိုင်အတွက် ထည့်သွင်းပရိုဂရမ် မရှိပါ</string>
+</resources>

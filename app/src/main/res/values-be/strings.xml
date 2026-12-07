@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Здымае частку абмежаванняў перадачы праз Bluetooth.</string>
+    <string name="status_active">Модуль актыўны</string>
+    <string name="status_active_desc">Падлучана да LSPosed-фрэймворка. Змены прымяняюцца неадкладна, перазапуску не патрабуецца.</string>
+    <string name="status_inactive">Модуль не актыўны</string>
+    <string name="status_inactive_desc">Уключыце модуль і яго абсяг у LSPosed, а потым зноў адчыніце гэты экран.</string>
+    <string name="feature_receive_title">Разблакіраваць абмежаванні тыпаў прымання Bluetooth</string>
+    <string name="feature_receive_desc">Прымайце ўваходзячыя перадачы Bluetooth з любым MIME-тыпам, а не толькі са спіса па змаўчанні.</string>
+    <string name="feature_send_title">Разблакіраваць абмежаванні адпраўкі Bluetooth і паказваць Bluetooth у аркушы абагульвання</string>
+    <string name="feature_send_desc">Адпраўляйце любы файл праз Bluetooth, нават з экранаў, якія фільтруюць па тыпе файла, і дадавайце радок Bluetooth у аркуш абагульвання для ўсіх тыпаў файлаў. Патрабуецца перазапуск сістэмы.</string>
+    <string name="feature_discoverable_title">Заўсёды ўшчувальны</string>
+    <string name="feature_discoverable_desc">Трымайце Bluetooth ушчувальным без адкрыцця старонкі спалучэння, без абмежавання часу.</string>
+    <string name="toast_scope_missing">Спачатку адзначце %1$s у абсягу LSPosed</string>
+    <string name="toast_not_activated">Модуль не ўключаны ў LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Налады</string>
+    <string name="nav_about">Пра праграму</string>
+    <string name="about_version_title">Бягучая версія</string>
+    <string name="about_project_title">Старонка праекта</string>
+    <string name="about_open_failed">Ніводнае прыкладанне не можа адкрыць гэтую спасылку</string>
+    <string name="update_latest_title">Апошняя версія</string>
+    <string name="update_tap_check">Націсніце, каб праверыць на GitHub</string>
+    <string name="update_checking">Правяраецца…</string>
+    <string name="update_available">%1$s, націсніце, каб спампаваць</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Націсніце, каб устанавіць</string>
+    <string name="update_need_permission">Патрабуецца дазвол на ўстаноўку, націсніце, каб дазволіць</string>
+    <string name="update_failed">Праверка не ўдалася, націсніце, каб паўтарыць</string>
+    <string name="update_install_failed">Няма ўстаноўшчыка для гэтага файла</string>
+</resources>

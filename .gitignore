@@ -15,3 +15,6 @@ keystore.properties
 # IDE
 .idea/
 *.iml
+
+# WorkBuddy agent memory - not part of the project
+.workbuddy-ai/

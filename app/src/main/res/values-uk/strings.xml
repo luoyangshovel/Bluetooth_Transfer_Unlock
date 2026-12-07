@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Знімає частину обмежень передавання через Bluetooth.</string>
+
+    <string name="status_active">Модуль активний</string>
+    <string name="status_active_desc">З\'єднано з LSPosed. Перемикачі набувають чинності негайно, без перезапуску.</string>
+    <string name="status_inactive">Модуль не активний</string>
+    <string name="status_inactive_desc">Увімкніть модуль і його область у LSPosed, а потім знову відкрийте цей екран.</string>
+
+    <string name="feature_receive_title">Приймати файли будь-якого типу</string>
+    <string name="feature_receive_desc">Приймає вхідні передавання Bluetooth будь-якого MIME-типу, а не лише стандартний список.</string>
+    <string name="feature_send_title">Надсилати файли будь-якого типу</string>
+    <string name="feature_send_desc">Дозволяє надсилати будь-які файли через Bluetooth, навіть там, де тип фільтрується.</string>
+    <string name="feature_discoverable_title">Завжди видимий</string>
+    <string name="feature_discoverable_desc">Лишається видимим без відкриття екрана сполучення та без обмеження часу.</string>
+
+    <string name="toast_scope_missing">Спочатку позначте %1$s у області LSPosed</string>
+    <string name="toast_not_activated">Модуль не активовано в LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Система (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Налаштування</string>
+    <string name="nav_about">Про застосунок</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Поточна версія</string>
+    <string name="about_project_title">Сторінка проєкту</string>
+    <string name="about_open_failed">Жоден застосунок не може відкрити це посилання</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">Остання версія</string>
+    <string name="update_tap_check">Торкніться, щоб перевірити на GitHub</string>
+    <string name="update_checking">Перевірка…</string>
+    <string name="update_available">%1$s, торкніться, щоб завантажити</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Торкніться, щоб установити</string>
+    <string name="update_need_permission">Потрібен дозвіл на встановлення, торкніться, щоб дозволити</string>
+    <string name="update_failed">Не вдалося перевірити, торкніться, щоб повторити</string>
+    <string name="update_install_failed">Немає програми встановлення для цього файла</string>
+</resources>

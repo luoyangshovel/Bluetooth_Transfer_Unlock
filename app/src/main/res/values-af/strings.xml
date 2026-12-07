@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Verwyder sommige Bluetooth-oordragbeperkings.</string>
+    <string name="status_active">Module aktief</string>
+    <string name="status_active_desc">Gekoppel aan die LSPosed-raamwerk. Veranderinge geld onmiddellik, geen herbegin nodig nie.</string>
+    <string name="status_inactive">Module nie aktief nie</string>
+    <string name="status_inactive_desc">Aktiveer die module en sy omvang in LSPosed, en heropen dan hierdie skerm.</string>
+    <string name="feature_receive_title">Ontsluit Bluetooth-ontvangstipebeperkings</string>
+    <string name="feature_receive_desc">Aanvaar inkomende Bluetooth-oordragte van enige MIME-tipe, nie net die voorraadlys nie.</string>
+    <string name="feature_send_title">Ontsluit Bluetooth-stuurbeperkings en wys Bluetooth in die deelblad</string>
+    <string name="feature_send_desc">Stuur enige lêer oor Bluetooth, ook vanaf skerms wat volgens lêertipe filtreer, en voeg \'n Bluetooth-ry in die deelblad vir alle lêertipes. Vereis \'n stelselherbegin.</string>
+    <string name="feature_discoverable_title">Altyd opspoorbaar</string>
+    <string name="feature_discoverable_desc">Hou Bluetooth opspoorbaar sonder om die koppelskerm oop te maak, sonder tydperk.</string>
+    <string name="toast_scope_missing">Merk eers %1$s in die LSPosed-omvang</string>
+    <string name="toast_not_activated">Module is nie in LSPosed geaktiveer nie</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Instellings</string>
+    <string name="nav_about">Aangaande</string>
+    <string name="about_version_title">Huidige weergawe</string>
+    <string name="about_project_title">Projekbladsy</string>
+    <string name="about_open_failed">Geen app kan hierdie skakel oopmaak nie</string>
+    <string name="update_latest_title">Nuutste weergawe</string>
+    <string name="update_tap_check">Tik om op GitHub te kontroleer</string>
+    <string name="update_checking">Kontroleer tans…</string>
+    <string name="update_available">%1$s, tik om af te laai</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tik om te installeer</string>
+    <string name="update_need_permission">Installasie-toestemming nodig, tik om toe te laat</string>
+    <string name="update_failed">Kontrole het misluk, tik om weer te probeer</string>
+    <string name="update_install_failed">Geen installeerder beskikbaar vir hierdie lêer nie</string>
+</resources>

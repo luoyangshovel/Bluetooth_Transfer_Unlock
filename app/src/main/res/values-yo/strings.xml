@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Yọ kankan ninu àkínídù àtẹ̀jádú Bluetooth kúrò.</string>
+    <string name="status_active">Àkànṣe ń ṣiṣẹ́</string>
+    <string name="status_active_desc">Ti ṣe asopọ̀ mọ́ àgbàlá LSPosed. Àwọn àyípadà ń ṣiṣẹ́ lẹsẹkẹsẹ, kò ní láì tún bẹ̀rẹ̀.</string>
+    <string name="status_inactive">Àkànṣe kò ṣiṣẹ́</string>
+    <string name="status_inactive_desc">Ṣí àkànṣe náà àti agbègbè rẹ̀ nínú LSPosed, lẹ́yìn náà tún ṣí ojú ewé yìí.</string>
+    <string name="feature_receive_title">Ṣí ìdíwọ́ irú gbigba Bluetooth</string>
+    <string name="feature_receive_desc">Gba àwọn fílẹ̀ Bluetooth tí ń wọ̀ọ̀ látọ̀dọ̀ irú MIME yòówù, kì í ṣe àkójọ àkọsílẹ̀ tàwọ̀ nìkan.</string>
+    <string name="feature_send_title">Ṣí ìdíwọ́ fíránṣẹ́ Bluetooth kí o sì fi Bluetooth hàn nínú ojú ewé pínpín</string>
+    <string name="feature_send_desc">Fi fílẹ̀ yòówù ránṣẹ̀ lọ́ǹà Bluetooth, pẹ̀lú ojú ewé tí ó ń yàn àgbékalẹ̀ fílẹ̀, kí o sì fi ìlàǹ Bluetooth kun ojú ewé pínpín fún gbogbo àwọn irú fílẹ̀. Ó nilọ̀ láì tún bẹ̀rẹ̀ ẹ̀rọ̀.</string>
+    <string name="feature_discoverable_title">Wọ́n lè rí ẹ nígbà gbogbo</string>
+    <string name="feature_discoverable_desc">Dújọ́ láiṣí ojú ewé asopọ̀ tí wọ́n lè rí ẹ, láìsí ìparun àkókò.</string>
+    <string name="toast_scope_missing">Kọ́kọ́ yan %1$s nínú àgbègbè LSPosed</string>
+    <string name="toast_not_activated">A kò tíì ṣí àkànṣe náà nínú LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Àwọn ètò</string>
+    <string name="nav_about">Nípa rẹ̀</string>
+    <string name="about_version_title">Àgbékalẹ̀ ìsinsìnyí</string>
+    <string name="about_project_title">Ojú ewé iṣẹ́ àkànṣe</string>
+    <string name="about_open_failed">Kò sí àpamọwọ́ tí ó lè ṣí ìlà yìí</string>
+    <string name="update_latest_title">Àgbékalẹ̀ tuntun jùlọ</string>
+    <string name="update_tap_check">Tẹ̀ láti dìbò nípa GitHub</string>
+    <string name="update_checking">Ń dìbò…</string>
+    <string name="update_available">%1$s, tẹ̀ láì gbà á</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tẹ̀ láì fi sílẹ̀</string>
+    <string name="update_need_permission">Ẹ̀tọ́ fi sílẹ̀ ṣe pàtàkì, tẹ̀ láti fúnní</string>
+    <string name="update_failed">Dìbò kò ṣe é ṣe, tẹ̀ láì gbiyanju lẹẹkansì</string>
+    <string name="update_install_failed">Kò sí èrọ tí ó lè fi fílẹ̀ yìí sílẹ̀</string>
+</resources>

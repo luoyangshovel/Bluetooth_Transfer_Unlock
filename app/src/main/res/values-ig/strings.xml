@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Na-ewere ụfọdụ oke mbugharị Bluetooth.</string>
+    <string name="status_active">Modul na-arụ ọrụ</string>
+    <string name="status_active_desc">Jikọtara na usoro LSPosed. Mgbanwe na-emetụta ozugbo, ọ dịghị mkpa ịmaliteghachi.</string>
+    <string name="status_inactive">Modul anaghị arụ ọrụ</string>
+    <string name="status_inactive_desc">Kwado modul na oke ya na LSPosed, wee meghachi mmeghe ihuenyo a.</string>
+    <string name="feature_receive_title">Mepee oke ụdị nnabata Bluetooth</string>
+    <string name="feature_receive_desc">Nabata nnyefe Bluetooth na-abata nke ụdị MIME ọ bụla, ọ bụghị naanị ndepụta mbụ.</string>
+    <string name="feature_send_title">Mepee oke izipu Bluetooth ma gosipụta Bluetooth na mpempe isi</string>
+    <string name="feature_send_desc">Zipu faịlụ ọ bụla site na Bluetooth, ọbụna site na ihuenyo na-achọ ụdị faịlụ, ma tinye ahịrị Bluetooth na mpempe isi maka ụdị faịlụ niile. Ọ chọrọ ịmaliteghazi usoro iji rụọ ọrụ.</string>
+    <string name="feature_discoverable_title">Na-ahụ anya mgbe niile</string>
+    <string name="feature_discoverable_desc">Debe Bluetooth na-ahụ anya na-enweghị imeghe ibe ijikọ, na-enweghị oke oge.</string>
+    <string name="toast_scope_missing">Bụrụ ụzọ họrọ %1$s na oke LSPosed</string>
+    <string name="toast_not_activated">A kwadoghị modul na LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Ntọala</string>
+    <string name="nav_about">Maka</string>
+    <string name="about_version_title">Ụdọdị dị ugbu a</string>
+    <string name="about_project_title">Ibe ọrụ</string>
+    <string name="about_open_failed">Ọ dịghị app nwere ike imeghe njikọ a</string>
+    <string name="update_latest_title">Ụdọdị ọhụrụ</string>
+    <string name="update_tap_check">Kụọ iji lelee na GitHub</string>
+    <string name="update_checking">Na-elele…</string>
+    <string name="update_available">%1$s, kụọ iji budata</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Kụọ iji wụnye</string>
+    <string name="update_need_permission">Ọ chọrọ ikike wụnye, kụọ iji kwe</string>
+    <string name="update_failed">Nlele dara, kụọ iji nwalegharịa</string>
+    <string name="update_install_failed">Ọ dịghị onye wụnyere faịlụ a</string>
+</resources>

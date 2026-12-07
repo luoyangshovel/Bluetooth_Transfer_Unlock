@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bluetooth uzatishning ba\'zi cheklovlarini olib tashlaydi.</string>
+    <string name="status_active">Modul faol</string>
+    <string name="status_active_desc">LSPosed freymvorkiga ulangan. O\'zgarishlar darhol qo\'llanadi, qayta ishga tushirish kerak emas.</string>
+    <string name="status_inactive">Modul faol emas</string>
+    <string name="status_inactive_desc">LSPosed ichida modulni va uning doirasini yoqing, so\'ng bu ekranni qaytadan oching.</string>
+    <string name="feature_receive_title">Bluetooth qabul qilish turi cheklovlarini ochish</string>
+    <string name="feature_receive_desc">Faqat standart ro\'yxat emas, har qanday MIME turidagi kiruvchi Bluetooth uzatishlarini qabul qiling.</string>
+    <string name="feature_send_title">Bluetooth yuborish cheklovlarini ochish va ulashish varag\'ida Bluetooth ko\'rsatish</string>
+    <string name="feature_send_desc">Fayl turi bo\'yicha filtrlaydigan ekranlardan ham har qanday faylni Bluetooth orqali yuboring va barcha fayl turlari uchun ulashish varag\'iga Bluetooth qatorini qo\'shing. Kuchga kirishi uchun tizimni qayta ishga tushirish kerak.</string>
+    <string name="feature_discoverable_title">Doim aniqlanadigan</string>
+    <string name="feature_discoverable_desc">Juftlash sahifasini ochmasdan Bluetooth aniqlanadigan holatda saqlang, vaqt chegarasisiz.</string>
+    <string name="toast_scope_missing">Avval LSPosed doirasida %1$s belgilang</string>
+    <string name="toast_not_activated">Modul LSPosed ichida yoqilmagan</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Sozlamalar</string>
+    <string name="nav_about">Haqida</string>
+    <string name="about_version_title">Joriy versiya</string>
+    <string name="about_project_title">Loyiha sahifasi</string>
+    <string name="about_open_failed">Bu havolani ochadigan ilova yo\'q</string>
+    <string name="update_latest_title">Eng so\'nggi versiya</string>
+    <string name="update_tap_check">GitHub\'da tekshirish uchun bosing</string>
+    <string name="update_checking">Tekshirilmoqda…</string>
+    <string name="update_available">%1$s, yuklab olish uchun bosing</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">O\'rnatish uchun bosing</string>
+    <string name="update_need_permission">O\'rnatish ruxsati kerak, ruxsat berish uchun bosing</string>
+    <string name="update_failed">Tekshiruv muvaffaqiyatsiz, qayta urinish uchun bosing</string>
+    <string name="update_install_failed">Bu fayl uchun o\'rnatuvchi dastur yo\'q</string>
+</resources>

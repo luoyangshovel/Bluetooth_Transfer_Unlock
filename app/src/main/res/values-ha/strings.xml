@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Yana ɗore wasu ƙuntataccen canja failin Bluetooth.</string>
+    <string name="status_active">An kunna module ɗin</string>
+    <string name="status_active_desc">An haɗa da tsarin LSPosed. Canje-canje suna aiki nan take, ba a buƙatar sake farawa ba.</string>
+    <string name="status_inactive">An kashe module ɗin</string>
+    <string name="status_inactive_desc">Kunna module ɗin da kewayonsa a cikin LSPosed, sannan sake buɗe wannan allon.</string>
+    <string name="feature_receive_title">Buɗe iyakokin nau\'in karɓar Bluetooth</string>
+    <string name="feature_receive_desc">Karɓi canja wurin Bluetooth mai zuwa na kowane nau\'in MIME, ba kawai jerin tsoho ba.</string>
+    <string name="feature_send_title">Buɗe iyakokin aika Bluetooth kuma nuna Bluetooth a cikin takardar rabawa</string>
+    <string name="feature_send_desc">Aika kowane fayil ta Bluetooth, ma\'ana daga allon da ke tacewa bisa nau\'in fayil, kuma ƙara layin Bluetooth a cikin takardar rabawa ga dukkan nau\'in fayiloli. Yin aiki buƙatar sake farawa na tsarin.</string>
+    <string name="feature_discoverable_title">Koyaushe ana ganowa</string>
+    <string name="feature_discoverable_desc">Kiyaye Bluetooth a ganowa ba tare da buɗe shafin haɗawa ba, ba tare da iyakar lokaci ba.</string>
+    <string name="toast_scope_missing">Da farko zaɓa %1$s a cikin kewayon LSPosed</string>
+    <string name="toast_not_activated">An kashe module ɗin a cikin LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Saituna</string>
+    <string name="nav_about">Game da</string>
+    <string name="about_version_title">Sigar yanzu</string>
+    <string name="about_project_title">Shafin aiki</string>
+    <string name="about_open_failed">Babu app da zai iya buɗe wannan hanyar haɗi</string>
+    <string name="update_latest_title">Sabuwar siga</string>
+    <string name="update_tap_check">Danna don duba a GitHub</string>
+    <string name="update_checking">Ana duba…</string>
+    <string name="update_available">%1$s, danna sauke</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Danna girka</string>
+    <string name="update_need_permission">Ana buƙatar izinin girka, danna don ba da izini</string>
+    <string name="update_failed">Bincike ya gaza, danna sake gwadawa</string>
+    <string name="update_install_failed">Babu mai girka don wannan fayil ɗin</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Հեռացնում է Bluetooth փոխանցման որոշ սահմանափակումներ:</string>
+    <string name="status_active">Մոդուլը ակտիվ է</string>
+    <string name="status_active_desc">Միացված է LSPosed ֆրեյմվորքին։ Փոփոխությունները կիրառվում են անմիջապես, վերագործարկում պետք չէ։</string>
+    <string name="status_inactive">Մոդուլը ակտիվ չէ</string>
+    <string name="status_inactive_desc">Միացրեք մոդուլը և դրա ծավալը LSPosed-ում, ապա նորից բացեք այս էկրանը։</string>
+    <string name="feature_receive_title">Բացել Bluetooth ընդունման տիպի սահմանափակումները</string>
+    <string name="feature_receive_desc">Ընդունեք մուտքային Bluetooth փոխանցումները ցանկացած MIME տիպով, ոչ միայն ստանդարտ ցանկը։</string>
+    <string name="feature_send_title">Բացել Bluetooth ուղարկման սահմանափակումները և ցույց տալ Bluetooth-ը կիսվելու թերթում</string>
+    <string name="feature_send_desc">Ուղարկեք ցանկացած ֆայլ Bluetooth-ով, նույնիսկ ֆայլի տիպով ֆիլտրող էկրաններից, և ավելացրեք Bluetooth տող կիսվելու թերթում բոլոր ֆայլերի տիպերի համար։ Կիրառվելու համար պահանջվում է համակարգի վերագործարկում։</string>
+    <string name="feature_discoverable_title">Միշտ հայտնաբերելի</string>
+    <string name="feature_discoverable_desc">Պահեք Bluetooth-ը հայտնաբերելի՝ առանց զուգավորման էջը բացելու, առանց ժամանակի սահմանափակման։</string>
+    <string name="toast_scope_missing">Նախ նշեք %1$s-ը LSPosed-ի ծավալում</string>
+    <string name="toast_not_activated">Մոդուլը միացված չէ LSPosed-ում</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Կարգավորումներ</string>
+    <string name="nav_about">Մասին</string>
+    <string name="about_version_title">Ընթացիկ տարբերակ</string>
+    <string name="about_project_title">Նախագծի էջ</string>
+    <string name="about_open_failed">Այս հղումը կարող է բացել ոչ մի հավելված</string>
+    <string name="update_latest_title">Վերջին տարբերակ</string>
+    <string name="update_tap_check">Հպեք GitHub-ում ստուգելու համար</string>
+    <string name="update_checking">Ստուգվում է…</string>
+    <string name="update_available">%1$s, ներբեռնելու համար հպեք</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Տեղադրելու համար հպեք</string>
+    <string name="update_need_permission">Տեղադրման թույլտվություն է անհրաժեշտ, թույլ տալու համար հպեք</string>
+    <string name="update_failed">Ստուգումը ձախողվեց, կրկին փորձելու համար հպեք</string>
+    <string name="update_install_failed">Այս ֆայլի համար տեղադրիչ չկա</string>
+</resources>

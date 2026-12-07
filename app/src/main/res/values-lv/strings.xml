@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Noņem dažus Bluetooth pārsūtīšanas ierobežojumus.</string>
+    <string name="status_active">Modulis ir aktīvs</string>
+    <string name="status_active_desc">Savienots ar LSPosed ietvaru. Izmaiņas stājas spēkā nekavējoties, restarts nav vajadzīgs.</string>
+    <string name="status_inactive">Modulis nav aktīvs</string>
+    <string name="status_inactive_desc">Ieslēdziet moduli un tā darbības jomu LSPosed, pēc tam atveriet šo ekrānu vēlreiz.</string>
+    <string name="feature_receive_title">Atceliet Bluetooth saņemšanas tipa ierobežojumus</string>
+    <string name="feature_receive_desc">Pieņemiet ienākošos Bluetooth pārsūtījumus ar jebkuru MIME tipu, ne tikai noklusējuma sarakstā.</string>
+    <string name="feature_send_title">Atceliet Bluetooth sūtīšanas ierobežojumus un rādiet Bluetooth koplietošanas lapā</string>
+    <string name="feature_send_desc">Sūtiet jebkuru failu caur Bluetooth, pat no ekrāniem, kas filtrē pēc faila tipa, un pievienojiet Bluetooth rindu koplietošanas lapā visiem failu tipiem. Ir nepieciešama sistēmas atsāknēšana.</string>
+    <string name="feature_discoverable_title">Vienmēr atklājams</string>
+    <string name="feature_discoverable_desc">Uzturiet Bluetooth atklājamu, neatverot savienošanas lapu, bez laika ierobežojuma.</string>
+    <string name="toast_scope_missing">Vispirms atzīmējiet %1$s LSPosed darbības jomā</string>
+    <string name="toast_not_activated">Modulis nav ieslēgts LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Iestatījumi</string>
+    <string name="nav_about">Par</string>
+    <string name="about_version_title">Pašreizējā versija</string>
+    <string name="about_project_title">Projekta lapa</string>
+    <string name="about_open_failed">Neviena lietotne nevar atvērt šo saiti</string>
+    <string name="update_latest_title">Jaunākā versija</string>
+    <string name="update_tap_check">Pieskarieties, lai pārbaudītu GitHub</string>
+    <string name="update_checking">Pārbauda…</string>
+    <string name="update_available">%1$s, pieskarieties lejupielādei</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Pieskarieties instalēšanai</string>
+    <string name="update_need_permission">Nepieciešama instalēšanas atļauja, pieskarieties, lai atļautu</string>
+    <string name="update_failed">Pārbaude neizdevās, pieskarieties, lai mēģinātu vēlreiz</string>
+    <string name="update_install_failed">Šim failam nav pieejama instalēšanas programma</string>
+</resources>

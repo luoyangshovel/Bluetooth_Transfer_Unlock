@@ -8,6 +8,7 @@ import android.util.Log;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
+import app.bluetoothtransferunlock.core.HookPrefs;
 import app.bluetoothtransferunlock.core.Hooks;
 
 import java.lang.reflect.Method;
@@ -88,7 +89,13 @@ public final class ShareSheetHooks {
     private ShareSheetHooks() {
     }
 
-    public static int install(@NonNull Hooks h, @NonNull ClassLoader loader) {
+    /** Non-null after install; checked on every resolver call so the toggle is live. */
+    @NonNull
+    private static volatile HookPrefs PREFERENCES =
+            new HookPrefs(new app.bluetoothtransferunlock.core.OffPreferences());
+
+    public static int install(@NonNull Hooks h, @NonNull HookPrefs prefs, @NonNull ClassLoader loader) {
+        PREFERENCES = prefs;
         StringBuilder tried = new StringBuilder();
         for (String name : SERVICE_CANDIDATES) {
             Class<?> clazz = h.findClass(loader, name);
@@ -114,7 +121,7 @@ public final class ShareSheetHooks {
     private static int hookQueries(@NonNull Hooks h, @NonNull Class<?> clazz) {
         return h.hookMethods(clazz, "share.resolver", ShareSheetHooks::isQueryList, chain -> {
             Object result = chain.proceed();
-            if (result != null) {
+            if (result != null && PREFERENCES.shareSheetRow()) {
                 try {
                     appendBluetooth(h, chain, result);
                 } catch (Throwable t) {

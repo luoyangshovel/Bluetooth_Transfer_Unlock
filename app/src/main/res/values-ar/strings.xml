@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">يزيل بعض قيود نقل البلوتوث.</string>
+
+    <string name="status_active">الوحدة مفعّلة</string>
+    <string name="status_active_desc">متصل بإطار LSPosed. تُطبَّق المفاتيح فورًا دون إعادة تشغيل.</string>
+    <string name="status_inactive">الوحدة غير مفعّلة</string>
+    <string name="status_inactive_desc">فعّل الوحدة ونطاقها في LSPosed ثم أعد فتح هذه الشاشة.</string>
+
+    <string name="feature_receive_title">استقبال أي نوع ملف</string>
+    <string name="feature_receive_desc">يقبل عمليات النقل الواردة عبر البلوتوث بأي نوع MIME، لا القائمة الافتراضية فقط.</string>
+    <string name="feature_send_title">إرسال أي نوع ملف</string>
+    <string name="feature_send_desc">يرسل أي ملف عبر البلوتوث حتى في الشاشات التي تصفّي حسب النوع.</string>
+    <string name="feature_discoverable_title">ظاهر دائمًا</string>
+    <string name="feature_discoverable_desc">يبقى ظاهرًا دون فتح شاشة الاقتران ودون مهلة زمنية.</string>
+
+    <string name="toast_scope_missing">حدّد %1$s في نطاق LSPosed أولًا</string>
+    <string name="toast_not_activated">الوحدة غير مفعّلة في LSPosed</string>
+    <string name="scope_name_bluetooth">البلوتوث (com.android.bluetooth)</string>
+    <string name="scope_name_system">النظام (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_about">حول</string>
+
+    <!-- About page -->
+    <string name="about_version_title">الإصدار الحالي</string>
+    <string name="about_project_title">صفحة المشروع</string>
+    <string name="about_open_failed">لا يوجد تطبيق يمكنه فتح هذا الرابط</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">أحدث إصدار</string>
+    <string name="update_tap_check">انقر للتحقق على GitHub</string>
+    <string name="update_checking">جارٍ التحقق…</string>
+    <string name="update_available">%1$s، انقر للتنزيل</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">انقر للتثبيت</string>
+    <string name="update_need_permission">إذن التثبيت مطلوب، انقر للسماح</string>
+    <string name="update_failed">فشل التحقق، انقر لإعادة المحاولة</string>
+    <string name="update_install_failed">لا يوجد برنامج تثبيت متاح لهذا الملف</string>
+</resources>

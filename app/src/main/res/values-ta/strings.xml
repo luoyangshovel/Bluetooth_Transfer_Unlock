@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">புளூடூத் பரிமாற்றத் தடைகளை நீக்குகிறது.</string>
+    <string name="status_active">தொகுதி செயலில்</string>
+    <string name="status_active_desc">LSPosed ஃப்ரேம்வொர்க்குடன் இணைக்கப்பட்டது. மாற்றங்கள் உடனடியாக பயன்படும், மறுதொடக்கம் தேவையில்லை.</string>
+    <string name="status_inactive">தொகுதி செயலில் இல்லை</string>
+    <string name="status_inactive_desc">LSPosed-இல் தொகுதி மற்றும் அதன் வரம்பை இயக்கவும், பிறகு இந்த திரையை மீண்டும் திறக்கவும்.</string>
+    <string name="feature_receive_title">புளூடூத் பெறும் வகை வரம்புகளை திறக்கவும்</string>
+    <string name="feature_receive_desc">இயல்பு பட்டியல் மட்டுமல்லாமல், எந்த MIME வகை உள்வரும் புளூடூத் பரிமாற்றத்தையும் ஏற்கவும்.</string>
+    <string name="feature_send_title">புளூடூத் அனுப்பும் வரம்புகளை திறத்தல் மற்றும் பங்கு தாளில் புளூடூத்தைக் காட்டு</string>
+    <string name="feature_send_desc">கோப்பு வகை வடிகட்டும் திரைகளிலிருந்தும் எந்த கோப்பையும் புளூடூத் வழியாக அனுப்பவும், மேலும் பங்கு தாளில் அனைத்து கோப்பு வகைகளுக்கும் புளூடூத் வரிசையை சேர்க்கவும். நடைமுறைக்கு வர கணினியை மறுதொடக்கம் செய்ய வேண்டும்.</string>
+    <string name="feature_discoverable_title">எப்போதும் கண்டறியக்கூடியது</string>
+    <string name="feature_discoverable_desc">இணைப்பு பக்கத்தைத் திறக்காமல் புளூடூத்தை கண்டறியக்கூடியதாக வைத்திருக்கவும், நேரம் முடிவு இல்லை.</string>
+    <string name="toast_scope_missing">முதலில் LSPosed வரம்பில் %1$s-ஐத் தேர்ந்தெடுக்கவும்</string>
+    <string name="toast_not_activated">தொகுதி LSPosed-இல் இயக்கப்படவில்லை</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+    <string name="nav_about">பற்றி</string>
+    <string name="about_version_title">தற்போதைய பதிப்பு</string>
+    <string name="about_project_title">திட்ட பக்கம்</string>
+    <string name="about_open_failed">இந்த இணைப்பைத் திறக்கும் பயன்பாடு இல்லை</string>
+    <string name="update_latest_title">சமீபத்திய பதிப்பு</string>
+    <string name="update_tap_check">GitHub-இல் சரிபார்க்க தட்டவும்</string>
+    <string name="update_checking">சரிபார்க்கிறது…</string>
+    <string name="update_available">%1$s, பதிவிறக்க தட்டவும்</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">நிறுவ தட்டவும்</string>
+    <string name="update_need_permission">நிறுவும் அனுமதி தேவை, அனுமதிக்க தட்டவும்</string>
+    <string name="update_failed">சரிபார்ப்பு தோல்வி, மீண்டும் முயற்சிக்க தட்டவும்</string>
+    <string name="update_install_failed">இந்த கோப்புக்கு நிறுவி இல்லை</string>
+</resources>

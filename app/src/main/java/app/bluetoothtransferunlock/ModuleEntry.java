@@ -1,12 +1,16 @@
 package app.bluetoothtransferunlock;
 
+import android.content.SharedPreferences;
 import android.os.Build;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
+import app.bluetoothtransferunlock.core.FeaturePrefs;
+import app.bluetoothtransferunlock.core.HookPrefs;
 import app.bluetoothtransferunlock.core.Hooks;
+import app.bluetoothtransferunlock.core.OffPreferences;
 import app.bluetoothtransferunlock.hooks.OppReceiveHooks;
 import app.bluetoothtransferunlock.hooks.OppSendHooks;
 import app.bluetoothtransferunlock.hooks.ScanModeHooks;
@@ -19,10 +23,13 @@ import java.util.Set;
 import io.github.libxposed.api.XposedModule;
 
 /**
- * Module entry. There is no activity and no configuration to write: the scope is
- * fixed in {@code META-INF/xposed/scope.list} and {@code module.prop} declares it
- * as static, so enabling the module in LSPosed and restarting the
- * target process is all it takes.
+ * Module entry. The scope stays declared in {@code META-INF/xposed/scope.list};
+ * what changed with the settings app is that the four features are individually
+ * switched through the RemotePreferences group the app writes into (default all
+ * OFF). Hooks are still installed eagerly - a hook body consults
+ * {@link HookPrefs} on every call, so a flip in the UI reaches the Bluetooth
+ * process through the framework's preference notification without a restart, and
+ * the share-sheet hook does the same in system_server.
  */
 public class ModuleEntry extends XposedModule {
 
@@ -35,9 +42,21 @@ public class ModuleEntry extends XposedModule {
     @Nullable
     private volatile Hooks hooks;
 
+    @Nullable
+    private volatile HookPrefs prefs;
+
     @Override
     public void onModuleLoaded(@NonNull ModuleLoadedParam param) {
         Hooks h = hooks();
+        SharedPreferences remote = null;
+        try {
+            remote = getRemotePreferences(FeaturePrefs.REMOTE_GROUP);
+        } catch (Throwable t) {
+            h.log(Log.WARN, "remote preferences unavailable (" + t + "); every feature stays off");
+        }
+        if (remote != null) {
+            prefs = new HookPrefs(remote);
+        }
         h.log(Log.INFO, "module loaded in " + param.getProcessName() + " (systemServer="
                 + param.isSystemServer() + ") by " + getFrameworkName() + " " + getFrameworkVersion()
                 + ", api " + getApiVersion());
@@ -62,9 +81,10 @@ public class ModuleEntry extends XposedModule {
     }
 
     /**
-     * The two features that live outside the Bluetooth APK: the discoverable timeout in
-     * whichever process owns it, and the share-sheet row, which has to be injected into
-     * system_server's intent resolution because the accept-list is another APK's manifest.
+     * The share-sheet row has to be injected into system_server's intent resolution
+     * because the accept-list is another APK's manifest. Its hook body checks the
+     * switch on every call, so the system reboot is only needed once for the hook to
+     * exist - the toggle itself is live.
      */
     @Override
     public void onSystemServerStarting(@NonNull SystemServerStartingParam param) {
@@ -72,10 +92,8 @@ public class ModuleEntry extends XposedModule {
         if (!INSTALLED.add(SYSTEM_SERVER)) {
             return;
         }
-        int discoverable = ScanModeHooks.installSystemServer(h, param.getClassLoader());
-        int share = ShareSheetHooks.install(h, param.getClassLoader());
-        h.log(Log.INFO, "[system_server] hooks installed: discoverable-fallback=" + discoverable
-                + ", share-sheet=" + share);
+        int share = ShareSheetHooks.install(h, prefs(), param.getClassLoader());
+        h.log(Log.INFO, "[system_server] hooks installed: share-sheet=" + share);
     }
 
     /**
@@ -109,9 +127,10 @@ public class ModuleEntry extends XposedModule {
             return;
         }
 
-        int receive = OppReceiveHooks.install(h, loader);
-        int send = OppSendHooks.install(h, loader);
-        int discoverable = ScanModeHooks.installBluetoothApp(h, loader);
+        HookPrefs p = prefs();
+        int receive = OppReceiveHooks.install(h, p, loader);
+        int send = OppSendHooks.install(h, p, loader);
+        int discoverable = ScanModeHooks.installBluetoothApp(h, p, loader);
 
         h.log(Log.INFO, "[" + packageName + "] hooks installed: receive=" + receive
                 + ", send=" + send + ", discoverable=" + discoverable);
@@ -123,6 +142,17 @@ public class ModuleEntry extends XposedModule {
             h.log(Log.WARN, "discoverable unlock found no hook point in the Bluetooth APK: "
                     + "check that the scope covers com.android.bluetooth and that the process was restarted");
         }
+    }
+
+    /** Never null: when the remote group is unreadable every read answers OFF. */
+    @NonNull
+    private HookPrefs prefs() {
+        HookPrefs local = prefs;
+        if (local == null) {
+            local = new HookPrefs(new OffPreferences());
+            prefs = local;
+        }
+        return local;
     }
 
     @NonNull

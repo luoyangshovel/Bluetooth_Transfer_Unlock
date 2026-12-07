@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Uklanja neka ograničenja Bluetooth prijenosa.</string>
+    <string name="status_active">Modul aktivan</string>
+    <string name="status_active_desc">Povezan s LSPosed okvirom. Promjene se primjenjuju odmah, ponovno pokretanje nije potrebno.</string>
+    <string name="status_inactive">Modul nije aktivan</string>
+    <string name="status_inactive_desc">Omogućite modul i njegov opseg u LSPosedu, a zatim ponovno otvorite ovaj zaslon.</string>
+    <string name="feature_receive_title">Otključajte ograničenja vrste Bluetooth primanja</string>
+    <string name="feature_receive_desc">Primajte dolazne Bluetooth prijenose bilo koje MIME vrste, ne samo zadani popis.</string>
+    <string name="feature_send_title">Otključajte ograničenja Bluetooth slanja i prikažite Bluetooth u listi za dijeljenje</string>
+    <string name="feature_send_desc">Šaljite bilo koju datoteku putem Bluetootha, čak i sa zaslonâ koji filtriraju po vrsti datoteke, i dodajte redak Bluetooth u listi za dijeljenje za sve vrste datoteka. Potrebno je ponovno pokretanje sustava.</string>
+    <string name="feature_discoverable_title">Uvijek vidljiv</string>
+    <string name="feature_discoverable_desc">Održavajte Bluetooth vidljivim bez otvaranja stranice za uparivanje, bez vremenskog ograničenja.</string>
+    <string name="toast_scope_missing">Prvo označite %1$s u LSPosed opsegu</string>
+    <string name="toast_not_activated">Modul nije omogućen u LSPosedu</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Postavke</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="about_version_title">Trenutačna verzija</string>
+    <string name="about_project_title">Stranica projekta</string>
+    <string name="about_open_failed">Nijedna aplikacija ne može otvoriti ovu poveznicu</string>
+    <string name="update_latest_title">Najnovija verzija</string>
+    <string name="update_tap_check">Dodirnite za provjeru na GitHubu</string>
+    <string name="update_checking">Provjera…</string>
+    <string name="update_available">%1$s, dodirnite za preuzimanje</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Dodirnite za instalaciju</string>
+    <string name="update_need_permission">Potrebno je dopuštenje za instalaciju, dodirnite za dopuštanje</string>
+    <string name="update_failed">Provjera nije uspjela, dodirnite za ponovni pokušaj</string>
+    <string name="update_install_failed">Nema dostupnog instalatera za ovu datoteku</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Nag-aalis ng ilang paghihigpit sa paglilipat ng Bluetooth.</string>
+    <string name="status_active">Aktibo ang module</string>
+    <string name="status_active_desc">Nakakonekta sa LSPosed framework. Agad na nagkakabisa ang mga toggle, walang kailangang i-restart.</string>
+    <string name="status_inactive">Hindi aktibo ang module</string>
+    <string name="status_inactive_desc">I-enable ang module at ang scope nito sa LSPosed, pagkatapos ay buksan muli ang screen na ito.</string>
+    <string name="feature_receive_title">I-unlock ang mga limitasyon ng uri ng pagtanggap sa Bluetooth</string>
+    <string name="feature_receive_desc">Tumatanggap ng anumang MIME uri ng papasok na Bluetooth transfer, hindi lamang ang stock na listahan.</string>
+    <string name="feature_send_title">I-unlock ang mga limitasyon ng pagpapadala sa Bluetooth at ipakita ang Bluetooth sa share sheet</string>
+    <string name="feature_send_desc">Magpadala ng anumang file sa Bluetooth, kahit mula sa mga screen na nagfi-filter ayon sa uri ng file, at magdagdag ng Bluetooth row sa share sheet para sa lahat ng uri ng file. Kailangan ng pag-restart ng system para magkabisa.</string>
+    <string name="feature_discoverable_title">Laging madiskubre</string>
+    <string name="feature_discoverable_desc">Panatilihing madiskubre ang Bluetooth nang hindi binubuksan ang pahina ng pag-pair, walang timeout.</string>
+    <string name="toast_scope_missing">Unahing i-tick ang %1$s sa LSPosed scope</string>
+    <string name="toast_not_activated">Hindi naka-enable ang module sa LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Mga Setting</string>
+    <string name="nav_about">Tungkol</string>
+    <string name="about_version_title">Kasalukuyang bersyon</string>
+    <string name="about_project_title">Pahina ng proyekto</string>
+    <string name="about_open_failed">Walang app na makakabukas ng link na ito</string>
+    <string name="update_latest_title">Pinakabagong bersyon</string>
+    <string name="update_tap_check">I-tap para suriin sa GitHub</string>
+    <string name="update_checking">Sinusuri…</string>
+    <string name="update_available">%1$s, i-tap para i-download</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">I-tap para i-install</string>
+    <string name="update_need_permission">Kailangan ng pahintulot sa pag-install, i-tap para payagan</string>
+    <string name="update_failed">Nabigo ang pagsusuri, i-tap para subukan muli</string>
+    <string name="update_install_failed">Walang available na installer para sa file na ito</string>
+</resources>

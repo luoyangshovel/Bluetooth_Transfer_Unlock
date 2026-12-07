@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">બ્લૂટૂથ ટ્રાન્સફરની કેટલીક મર્યાદાઓ દૂર કરે છે.</string>
+    <string name="status_active">મોડ્યુલ સક્રિય</string>
+    <string name="status_active_desc">LSPosed ફ્રેમવર્ક સાથે જોડાયેલું. ફેરફારો તરત લાગુ થાય છે, પુનઃપ્રારંભની જરૂર નથી.</string>
+    <string name="status_inactive">મોડ્યુલ સક્રિય નથી</string>
+    <string name="status_inactive_desc">LSPosed માં મોડ્યુલ અને તેનો સ્કોપ સક્રિય કરો, પછી આ સ્ક્રીન ફરી ખોલો.</string>
+    <string name="feature_receive_title">બ્લુટૂથ મેળવવાની પ્રકાર મર્યાદાઓ અનલોક કરો</string>
+    <string name="feature_receive_desc">ફક્ત સ્ટોક યાદી નહીં, કોઈપણ MIME પ્રકારનું આવનારું બ્લુટૂથ ટ્રાન્સફર સ્વીકારો.</string>
+    <string name="feature_send_title">બ્લુટૂથ મોકલવાની મર્યાદાઓ અનલોક કરો અને શેર શીટમાં બ્લુટૂથ બતાવો</string>
+    <string name="feature_send_desc">ફાઇલ પ્રકાર પ્રમાણે ફિલ્ટર કરતી સ્ક્રીનમાંથી પણ કોઈપણ ફાઇલ બ્લુટૂથ દ્વારા મોકલો, અને શેર શીટમાં તમામ ફાઇલ પ્રકારો માટે બ્લુટૂથ પંક્તિ ઉમેરો. લાગુ થવા માટે સિસ્ટમ પુનઃપ્રારંભ કરવું જરૂરી છે.</string>
+    <string name="feature_discoverable_title">હંમેશા શોધી શકાય તેવું</string>
+    <string name="feature_discoverable_desc">પેરિંગ પેજ ખોલ્યા વિના બ્લુટૂથ શોધી શકાય તેવું રાખો, કોઈ ટાઇમઆઉટ વિના.</string>
+    <string name="toast_scope_missing">પહેલા LSPosed સ્કોપમાં %1$s પસંદ કરો</string>
+    <string name="toast_not_activated">મોડ્યુલ LSPosed માં સક્રિય નથી</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">સેટિંગ્સ</string>
+    <string name="nav_about">વિશે</string>
+    <string name="about_version_title">વર્તમાન સંસ્કરણ</string>
+    <string name="about_project_title">પ્રોજેક્ટ પેજ</string>
+    <string name="about_open_failed">આ લિંક ખોલી શકે તેવી કોઈ એપ નથી</string>
+    <string name="update_latest_title">નવીનતમ સંસ્કરણ</string>
+    <string name="update_tap_check">GitHub પર તપાસવા ટેપ કરો</string>
+    <string name="update_checking">તપાસી રહ્યાં છે…</string>
+    <string name="update_available">%1$s, ડાઉનલોડ કરવા ટેપ કરો</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ઇન્સ્ટોલ કરવા ટેપ કરો</string>
+    <string name="update_need_permission">ઇન્સ્ટોલની મંજૂરી જોઈએ, મંજૂર કરવા ટેપ કરો</string>
+    <string name="update_failed">તપાસ નિષ્ફળ, ફરી પ્રયાસ કરવા ટેપ કરો</string>
+    <string name="update_install_failed">આ ફાઇલ માટે કોઈ ઇન્સ્ટોલર નથી</string>
+</resources>

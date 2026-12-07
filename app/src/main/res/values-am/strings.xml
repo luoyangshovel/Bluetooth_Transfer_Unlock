@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">የብሉቱዝ ማስተላለፍ አንዳንድ ገደቦችን ያስወግዳል።</string>
+    <string name="status_active">ሞጁል ገብቷል</string>
+    <string name="status_active_desc">ከ LSPosed ማዕቀፉ ጋር ተገናኝቷል። ለውጦች ወዲያውኑ ተግባራዊ ይሆናሉ፣ እንደገና ማስጀመር አያስፈልግም።</string>
+    <string name="status_inactive">ሞጁል አልገባም</string>
+    <string name="status_inactive_desc">ሞጁሉን እና ስፋቱን በ LSPosed ውስጥ ያንቁ፣ ከዚያ ይህን ማያ ገጽ እንደገና ይክፈቱ።</string>
+    <string name="feature_receive_title">የብሉቱዝ መቀበያ ዓይነት ገደቦችን ይክፈቱ</string>
+    <string name="feature_receive_desc">ነባሪው ዝርዝር ብቻ ሳይሆን ማንኛውንም የ MIME ዓይነት ግቢት ብሉቱዝ ማስተላለፍ ይቀበሉ።</string>
+    <string name="feature_send_title">የብሉቱዝ መላኪያ ገደቦችን ይክፈቱ እና በመጋራት ገጽ ብሉቱዝን ያሳዩ</string>
+    <string name="feature_send_desc">በፋይል ዓይነት ማጣሪያ በሚያሳልፉ ማያ ገጾች ላይም ቢሆን ማንኛውንም ፋይል በብሉቱዝ ይላኩ፣ እና ለሁሉም የፋይል ዓይነቶች በመጋራት ገጽ የብሉቱዝ ረድፍ ያክሉ። ተግባራዊ ለመሆን ስርዓቱን እንደገና ማስጀመር ያስፈልጋል።</string>
+    <string name="feature_discoverable_title">ሁልጊዜ ተገኝነት</string>
+    <string name="feature_discoverable_desc">የጥንድ ገጹን ሳይከፍቱ ብሉቱዝን ተገኝነት ይጠብቁ፣ ያለ ጊዜ ገደብ።</string>
+    <string name="toast_scope_missing">መጀመሪያ በ LSPosed ስፋት ውስጥ %1$s ይምረጡ</string>
+    <string name="toast_not_activated">ሞጁል በ LSPosed ውስጥ አልነበረም</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ቅንብሮች</string>
+    <string name="nav_about">ስለ</string>
+    <string name="about_version_title">አሁን ያለው ስሪት</string>
+    <string name="about_project_title">የፕሮጀክት ገጽ</string>
+    <string name="about_open_failed">ይህን አገናኝ የሚከፍት መተግበሪያ የለም</string>
+    <string name="update_latest_title">የቅርብ ጊዜ ስሪት</string>
+    <string name="update_tap_check">በ GitHub ላይ ለማረጋገጥ ይንኩ</string>
+    <string name="update_checking">በማረጋገጥ ላይ…</string>
+    <string name="update_available">%1$s፣ ለማውረድ ይንኩ</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ለመጫን ይንኩ</string>
+    <string name="update_need_permission">የመጫን ፈቃድ ያስፈልጋል፣ ለመፍቀድ ይንኩ</string>
+    <string name="update_failed">ማረጋገጥ አልተሳካም፣ እንደገና ለመሞከር ይንኩ</string>
+    <string name="update_install_failed">ለዚህ ፋይል መጫኛ የለም</string>
+</resources>

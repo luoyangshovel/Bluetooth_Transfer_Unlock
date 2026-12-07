@@ -1,5 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Bluetooth Transfer Unlock</string>
-    <string name="app_description">解除蓝牙发送与接收文件类型与配对界面以外不可见的限制，若无需强制所有文件类型分享时在面板内添加蓝牙功能，作用域仅选择蓝牙即可，无需选择system。</string>
+    <!-- Not translated on purpose: the title is the app name everywhere, so the
+         top app bar and the launcher label never disagree with each other. -->
+    <string name="app_name" translatable="false">Bluetooth Transfer Unlock</string>
+    <string name="app_description">Removes some Bluetooth transfer restrictions.</string>
+
+    <string name="status_active">Module active</string>
+    <string name="status_active_desc">Connected to the LSPosed framework. Toggles apply immediately, no restart needed.</string>
+    <string name="status_inactive">Module not active</string>
+    <string name="status_inactive_desc">Enable the module and its scope in LSPosed, then reopen this screen.</string>
+
+    <string name="feature_receive_title">Unlock Bluetooth receive type limits</string>
+    <string name="feature_receive_desc">Accept inbound Bluetooth transfers of any MIME type, not only the stock accept-list.</string>
+    <string name="feature_send_title">Unlock Bluetooth send type limits and show Bluetooth in the share sheet</string>
+    <string name="feature_send_desc">Send any file over Bluetooth, even from screens that filter by file type, and offer a Bluetooth row in the share sheet for every file type. Requires a system reboot to take effect.</string>
+    <string name="feature_discoverable_title">Always discoverable</string>
+    <string name="feature_discoverable_desc">Keep Bluetooth discoverable without opening the pairing page, with no timeout.</string>
+
+    <string name="toast_scope_missing">Tick %1$s in the LSPosed scope first</string>
+    <string name="toast_not_activated">Module is not active in LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- About page -->
+    <string name="about_version_title">Current version</string>
+    <string name="about_project_title">Project home</string>
+    <string name="about_open_failed">No app can open this link</string>
+    <!-- Not translated: a URL is the same in every language. -->
+    <string name="about_project_url" translatable="false">https://github.com/luoyangshovel/Bluetooth_Transfer_Unlock</string>
+
+    <!-- Update check: the third card's headline is always the same label; the
+         line under it names what the check found and what tapping does now. -->
+    <string name="update_latest_title">Latest version</string>
+    <string name="update_tap_check">Tap to check on GitHub</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_latest_value" translatable="false">%1$s</string>
+    <string name="update_available">%1$s, tap to download</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Tap to install</string>
+    <string name="update_need_permission">Install permission needed, tap to allow</string>
+    <string name="update_failed">Check failed, tap to retry</string>
+    <string name="update_install_failed">No installer available for this file</string>
 </resources>

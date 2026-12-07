@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ब्लूटूथ ट्रांसफ़र की कुछ सीमाएँ हटाता है।</string>
+
+    <string name="status_active">मॉड्यूल सक्रिय</string>
+    <string name="status_active_desc">LSPosed फ़्रेमवर्क से जुड़ा है। बदलाव तुरंत लागू होते हैं, रीस्टार्ट ज़रूरी नहीं।</string>
+    <string name="status_inactive">मॉड्यूल सक्रिय नहीं है</string>
+    <string name="status_inactive_desc">LSPosed में मॉड्यूल और उसका स्कोप चालू करें, फिर यह स्क्रीन दोबारा खोलें।</string>
+
+    <string name="feature_receive_title">कोई भी फ़ाइल प्रकार पाएँ</string>
+    <string name="feature_receive_desc">डिफ़ॉल्ट सूची नहीं, बल्कि हर MIME प्रकार के आने वाले ब्लूटूथ ट्रांसफ़र स्वीकार करता है।</string>
+    <string name="feature_send_title">कोई भी फ़ाइल भेजें</string>
+    <string name="feature_send_desc">उन स्क्रीन पर भी ब्लूटूथ से कोई भी फ़ाइल भेजता है जो प्रकार के हिसाब से फ़िल्टर करती हैं।</string>
+    <string name="feature_discoverable_title">हमेशा खोजा जा सके</string>
+    <string name="feature_discoverable_desc">पेयरिंग पेज खोले बिना खोजा जा सकने योग्य रहें, बिना किसी समय-सीमा के।</string>
+
+    <string name="toast_scope_missing">पहले LSPosed स्कोप में %1$s चुनें</string>
+    <string name="toast_not_activated">मॉड्यूल LSPosed में सक्रिय नहीं है</string>
+    <string name="scope_name_bluetooth">ब्लूटूथ (com.android.bluetooth)</string>
+    <string name="scope_name_system">सिस्टम (system / android)</string>
+
+    <!-- Bottom bar -->
+    <string name="nav_settings">सेटिंग</string>
+    <string name="nav_about">जानकारी</string>
+
+    <!-- About page -->
+    <string name="about_version_title">मौजूदा संस्करण</string>
+    <string name="about_project_title">प्रोजेक्ट पेज</string>
+    <string name="about_open_failed">इस लिंक को खोलने वाला कोई ऐप नहीं है</string>
+
+    <!-- Update check -->
+    <string name="update_latest_title">नवीनतम संस्करण</string>
+    <string name="update_tap_check">GitHub पर जाँचने के लिए टैप करें</string>
+    <string name="update_checking">जाँच हो रही है…</string>
+    <string name="update_available">%1$s, डाउनलोड करने के लिए टैप करें</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">इंस्टॉल करने के लिए टैप करें</string>
+    <string name="update_need_permission">इंस्टॉल की अनुमति चाहिए, अनुमति देने के लिए टैप करें</string>
+    <string name="update_failed">जाँच विफल, फिर कोशिश करने के लिए टैप करें</string>
+    <string name="update_install_failed">इस फ़ाइल के लिए कोई इंस्टॉलर उपलब्ध नहीं है</string>
+</resources>

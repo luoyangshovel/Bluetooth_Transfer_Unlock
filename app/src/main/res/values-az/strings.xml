@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Bəzi Bluetooth köçürmə məhdudiyyətlərini aradan qaldırır.</string>
+    <string name="status_active">Modul aktivdir</string>
+    <string name="status_active_desc">LSPosed çərçivəsinə qoşulub. Dəyişikliklər dərhal tətbiq olunur, yenidən başlatma lazım deyil.</string>
+    <string name="status_inactive">Modul aktiv deyil</string>
+    <string name="status_inactive_desc">Modulu və onun əhatəsini LSPosed-da aktivləşdirin, sonra bu ekranı yenidən açın.</string>
+    <string name="feature_receive_title">Bluetooth qəbul növü məhdudiyyətlərini açın</string>
+    <string name="feature_receive_desc">Yalnız stok siyahısı deyil, istənilən MIME növündəki daxil olan Bluetooth köçürmələrini qəbul edin.</string>
+    <string name="feature_send_title">Bluetooth göndərmə məhdudiyyətlərini açın və paylaşma vərəqində Bluetooth göstərin</string>
+    <string name="feature_send_desc">Fayl növünə görə filtrləyən ekranlardan belə istənilən faylı Bluetooth ilə göndərin və bütün fayl növləri üçün paylaşma vərəqinə Bluetooth sətri əlavə edin. Tətbiq olunması üçün sistemin yenidən başladıılması lazımdır.</string>
+    <string name="feature_discoverable_title">Həmişə aşkarlanabilən</string>
+    <string name="feature_discoverable_desc">Cütləşdirmə səhifəsini açmadan Bluetooth-u aşkarlanabilən saxlayın, vaxt məhdudiyyəti olmadan.</string>
+    <string name="toast_scope_missing">Əvvəlcə LSPosed əhatəsində %1$s işarələyin</string>
+    <string name="toast_not_activated">Modul LSPosed-da aktivləşdirilməyib</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">Parametrlər</string>
+    <string name="nav_about">Haqqında</string>
+    <string name="about_version_title">Cari versiya</string>
+    <string name="about_project_title">Layihə səhifəsi</string>
+    <string name="about_open_failed">Bu keçidi aça bilən tətbiq yoxdur</string>
+    <string name="update_latest_title">Ən yeni versiya</string>
+    <string name="update_tap_check">GitHub-da yoxlamaq üçün toxunun</string>
+    <string name="update_checking">Yoxlanılır…</string>
+    <string name="update_available">%1$s, yükləmək üçün toxunun</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">Quraşdırmaq üçün toxunun</string>
+    <string name="update_need_permission">Quraşdırma icazəsi lazımdır, icazə vermək üçün toxunun</string>
+    <string name="update_failed">Yoxlama alınmadı, yenidən cəhd etmək üçün toxunun</string>
+    <string name="update_install_failed">Bu fayl üçün quraşdırıcı yoxdur</string>
+</resources>

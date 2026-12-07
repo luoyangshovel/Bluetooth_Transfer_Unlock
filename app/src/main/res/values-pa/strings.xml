@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">ਬਲੂਟੂਥ ਟ੍ਰਾਂਸਫਰ ਦੀਆਂ ਕੁਝ ਪਾਬੰਦੀਆਂ ਹਟਾਉਂਦਾ ਹੈ।</string>
+    <string name="status_active">ਮੋਡੀਊਲ ਸਰਗਰਮ</string>
+    <string name="status_active_desc">LSPosed ਫਰੇਮਵਰਕ ਨਾਲ ਜੁੜਿਆ। ਬਦਲਾਅ ਤੁਰੰਤ ਲਾਗੂ ਹੁੰਦੇ ਹਨ, ਮੁੜ ਚਾਲੂ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।</string>
+    <string name="status_inactive">ਮੋਡੀਊਲ ਸਰਗਰਮ ਨਹੀਂ</string>
+    <string name="status_inactive_desc">LSPosed ਵਿੱਚ ਮੋਡੀਊਲ ਅਤੇ ਇਸਦਾ ਸਕੋਪ ਸਮਰੱਥ ਕਰੋ, ਫਿਰ ਇਹ ਸਕਰੀਨ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।</string>
+    <string name="feature_receive_title">ਬਲੂਟੁੱਥ ਪ੍ਰਾਪਤੀ ਕਿਸਮ ਦੀਆਂ ਸੀਮਾਵਾਂ ਅਨਲੌਕ ਕਰੋ</string>
+    <string name="feature_receive_desc">ਸਿਰਫ਼ ਸਟਾਕ ਸੂਚੀ ਨਹੀਂ, ਕਿਸੇ ਵੀ MIME ਕਿਸਮ ਦੇ ਆਉਣ ਵਾਲੇ ਬਲੂਟੁੱਥ ਟ੍ਰਾਂਸਫਰ ਸਵੀਕਾਰ ਕਰੋ।</string>
+    <string name="feature_send_title">ਬਲੂਟੁੱਥ ਭੇਜਣ ਦੀਆਂ ਸੀਮਾਵਾਂ ਅਨਲੌਕ ਕਰੋ ਅਤੇ ਸ਼ੇਅਰ ਸ਼ੀਟ ਵਿੱਚ ਬਲੂਟੁੱਥ ਦਿਖਾਓ</string>
+    <string name="feature_send_desc">ਫਾਈਲ ਕਿਸਮ ਅਨੁਸਾਰ ਫਿਲਟਰ ਕਰਨ ਵਾਲੀਆਂ ਸਕਰੀਨਾਂ ਤੋਂ ਵੀ ਕੋਈ ਵੀ ਫਾਈਲ ਬਲੂਟੁੱਥ ਰਾਹੀਂ ਭੇਜੋ, ਅਤੇ ਸ਼ੇਅਰ ਸ਼ੀਟ ਵਿੱਚ ਹਰ ਫਾਈਲ ਕਿਸਮ ਲਈ ਬਲੂਟੁੱਥ ਕਤਾਰ ਜੋੜੋ। ਲਾਗੂ ਹੋਣ ਲਈ ਸਿਸਟਮ ਮੁੜ ਚਾਲੂ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ।</string>
+    <string name="feature_discoverable_title">ਹਮੇਸ਼ਾ ਖੋਜਯੋਗ</string>
+    <string name="feature_discoverable_desc">ਪੇਅਰਿੰਗ ਪੰਨਾ ਖੋਲ੍ਹੇ ਬਿਨਾਂ ਬਲੂਟੁੱਥ ਖੋਜਯੋਗ ਰੱਖੋ, ਕੋਈ ਟਾਈਮਆਊਟ ਨਹੀਂ।</string>
+    <string name="toast_scope_missing">ਪਹਿਲਾਂ LSPosed ਸਕੋਪ ਵਿੱਚ %1$s ਨੂੰ ਟਿੱਕ ਕਰੋ</string>
+    <string name="toast_not_activated">ਮੋਡੀਊਲ LSPosed ਵਿੱਚ ਸਮਰੱਥ ਨਹੀਂ ਹੈ</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="nav_about">ਬਾਰੇ</string>
+    <string name="about_version_title">ਮੌਜੂਦਾ ਸੰਸਕਰਣ</string>
+    <string name="about_project_title">ਪ੍ਰੋਜੈਕਟ ਪੰਨਾ</string>
+    <string name="about_open_failed">ਇਹ ਲਿੰਕ ਖੋਲ੍ਹਣ ਵਾਲੀ ਕੋਈ ਐਪ ਨਹੀਂ ਹੈ</string>
+    <string name="update_latest_title">ਨਵੀਨਤਮ ਸੰਸਕਰਣ</string>
+    <string name="update_tap_check">GitHub ਉੱਤੇ ਜਾਂਚ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="update_checking">ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="update_available">%1$s, ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="update_need_permission">ਇੰਸਟਾਲ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ, ਇਜਾਜ਼ਤ ਦੇਣ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="update_failed">ਜਾਂਚ ਅਸਫ਼ਲ, ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="update_install_failed">ਇਸ ਫਾਈਲ ਲਈ ਕੋਈ ਇੰਸਟਾਲਰ ਨਹੀਂ ਹੈ</string>
+</resources>

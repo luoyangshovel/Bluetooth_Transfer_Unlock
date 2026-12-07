@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">აშორებს Bluetooth-ის გადაცემის ზოგიერთ შეზღუდვას.</string>
+    <string name="status_active">მოდული აქტიურია</string>
+    <string name="status_active_desc">დაკავშირებულია LSPosed ფრეიმვორკთან. ცვლილებები აქტიურდება დაუყოვნებლივ, გადატვირთვა არ სჭირდება.</string>
+    <string name="status_inactive">მოდული არ არის აქტიური</string>
+    <string name="status_inactive_desc">ჩართეთ მოდული და მისი ფარგლები LSPosed-ში, შემდეგ ხელახლა გახსენით ეს ეკრანი.</string>
+    <string name="feature_receive_title">Bluetooth მიღების ტიპის შეზღუდვების გახსნა</string>
+    <string name="feature_receive_desc">მიიღეთ შემავალი Bluetooth გადაცემები ნებისმიერი MIME ტიპით, არა მხოლოდ სტანდარტული სიით.</string>
+    <string name="feature_send_title">Bluetooth გაგზავნის შეზღუდვების გახსნა და Bluetooth-ის ჩვენება გაზიარების ფურცელში</string>
+    <string name="feature_send_desc">გაგზავნეთ ნებისმიერი ფაილი Bluetooth-ით, ფაილის ტიპით ფილტრავენ ეკრანებიდანაც კი, და დაამატეთ Bluetooth სტრიქონი გაზიარების ფურცელში ყველა ფაილის ტიპისთვის. ამოქმედებას სჭირდება სისტემის გადატვირთვა.</string>
+    <string name="feature_discoverable_title">ყოველთვის აღმოჩენადი</string>
+    <string name="feature_discoverable_desc">შეინარჩუნეთ Bluetooth აღმოჩენადად დაწყვილების გვერდის გახსნის გარეშე, დროის შეზღუდვის გარეშე.</string>
+    <string name="toast_scope_missing">ჯერ მონიშნეთ %1$s LSPosed-ის ფარგლებში</string>
+    <string name="toast_not_activated">მოდული ჩართული არ არის LSPosed-ში</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">System (system / android)</string>
+    <string name="nav_settings">პარამეტრები</string>
+    <string name="nav_about">შესახებ</string>
+    <string name="about_version_title">მიმდინარე ვერსია</string>
+    <string name="about_project_title">პროექტის გვერდი</string>
+    <string name="about_open_failed">ამ ბმულის გახსნა შეუძლია არცერთ აპს</string>
+    <string name="update_latest_title">უახლესი ვერსია</string>
+    <string name="update_tap_check">შეეხეთ GitHub-ში შესამოწმებლად</string>
+    <string name="update_checking">მოწმდება…</string>
+    <string name="update_available">%1$s, ჩამოსატვირთად შეეხეთ</string>
+    <string name="update_progress">%1$d%%</string>
+    <string name="update_ready">დასაყენებლად შეეხეთ</string>
+    <string name="update_need_permission">დაყენების ნებართვაა საჭირო, დასაშვებად შეეხეთ</string>
+    <string name="update_failed">შემოწმება ჩავარდა, ხელახლა სცადოთ შეეხეთ</string>
+    <string name="update_install_failed">ამ ფაილისთვის დამყენებელი არ არის</string>
+</resources>

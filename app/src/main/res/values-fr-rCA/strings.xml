@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_description">Supprime certaines restrictions de transfert Bluetooth.</string>
+    <string name="status_active">Module actif</string>
+    <string name="status_active_desc">Connecté au framework LSPosed. Les interrupteurs agissent immédiatement, sans redémarrage.</string>
+    <string name="status_inactive">Module inactif</string>
+    <string name="status_inactive_desc">Activez le module et sa portée dans LSPosed, puis rouvrez cet écran.</string>
+    <string name="feature_receive_title">Recevoir tout type de fichier</string>
+    <string name="feature_receive_desc">Accepte les transferts Bluetooth entrants de tout type MIME, pas seulement la liste d\'origine.</string>
+    <string name="feature_send_title">Envoyer tout type de fichier</string>
+    <string name="feature_send_desc">Permet d\'envoyer n\'importe quel fichier par Bluetooth, même depuis les écrans qui filtrent par type.</string>
+    <string name="feature_discoverable_title">Toujours visible</string>
+    <string name="feature_discoverable_desc">Reste détectable sans ouvrir l\'écran d\'appairage et sans limite de temps.</string>
+    <string name="toast_scope_missing">Cochez d\'abord %1$s dans la portée LSPosed</string>
+    <string name="toast_not_activated">Le module n\'est pas activé dans LSPosed</string>
+    <string name="scope_name_bluetooth">Bluetooth (com.android.bluetooth)</string>
+    <string name="scope_name_system">Système (system / android)</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="nav_about">À propos</string>
+    <string name="about_version_title">Version actuelle</string>
+    <string name="about_project_title">Page du projet</string>
+    <string name="about_open_failed">Aucune application ne peut ouvrir ce lien</string>
+    <string name="update_latest_title">Dernière version</string>
+    <string name="update_tap_check">Touchez pour vérifier sur GitHub</string>
+    <string name="update_checking">Vérification…</string>
+    <string name="update_available">%1$s, touchez pour télécharger</string>
+    <string name="update_progress">%1$d %%</string>
+    <string name="update_ready">Touchez pour installer</string>
+    <string name="update_need_permission">Autorisation d\'installation requise, touchez pour autoriser</string>
+    <string name="update_failed">Échec de la vérification, touchez pour réessayer</string>
+    <string name="update_install_failed">Aucun installateur disponible pour ce fichier</string>
+</resources>
